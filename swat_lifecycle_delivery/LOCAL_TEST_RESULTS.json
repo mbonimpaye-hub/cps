@@ -1,0 +1,8 @@
+{
+  "tests": 8,
+  "passed": 8,
+  "warnings_as_errors": true,
+  "elapsed_seconds": 19.689,
+  "complete_synthetic_13_condition_project": true,
+  "actual_swat_lifecycle_run": false
+}

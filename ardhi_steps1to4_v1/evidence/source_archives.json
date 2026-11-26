@@ -1,0 +1,14 @@
+{
+  "hai_preprocessing_metadata_v2.zip": {
+    "sha256": "469ffe58646a11e4219293cf003525a39f00fa0f665dd771c217738087ced7e5"
+  },
+  "hai_ridge_baseline_evidence_v1.zip": {
+    "sha256": "2955c9cc8cd9a3dad0692cc2e8df59762274486cb014734e6ff4773e65b6e009"
+  },
+  "hai_response_attribution_evidence_v1.zip": {
+    "sha256": "a1265387fe2efe7104559825e4b0eeaabbcf2752f5519aa18bbabf07212761b2"
+  },
+  "hai_calibration_comparison_evidence_v1.zip": {
+    "sha256": "d6da9bf3f1b41182058d8c9b3ad7e9c7d2a135d9c7f1d362be4cec8756b23cc7"
+  }
+}

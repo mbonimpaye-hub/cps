@@ -1,0 +1,87 @@
+{
+  "dataset": "WADI.A1_9 Oct 2017",
+  "status": "initial protocol before model experiments",
+  "timestamp_basis": "Source-local timestamps; no timezone conversion",
+  "sampling_interval_seconds": 1,
+  "interval_convention": "[start_inclusive, end_exclusive)",
+  "partitions": [
+    {
+      "name": "detector_fit",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-09-25 18:00:00",
+      "end_exclusive": "2017-09-29 18:00:00",
+      "expected_rows": 345600
+    },
+    {
+      "name": "context_fit",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-09-29 18:00:00",
+      "end_exclusive": "2017-10-02 18:00:00",
+      "expected_rows": 259200
+    },
+    {
+      "name": "calibration",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-10-02 18:00:00",
+      "end_exclusive": "2017-10-04 18:00:00",
+      "expected_rows": 172800
+    },
+    {
+      "name": "protected_reference",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-10-04 18:00:00",
+      "end_exclusive": "2017-10-05 18:00:00",
+      "expected_rows": 86400
+    },
+    {
+      "name": "development",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-10-05 18:00:00",
+      "end_exclusive": "2017-10-07 18:00:00",
+      "expected_rows": 172800
+    },
+    {
+      "name": "benign_test",
+      "source": "WADI_14days.csv",
+      "start_inclusive": "2017-10-07 18:00:00",
+      "end_exclusive": "2017-10-09 18:00:00",
+      "expected_rows": 172800
+    },
+    {
+      "name": "original_attack_test",
+      "source": "WADI_attackdata.csv",
+      "start_inclusive": "2017-10-09 18:00:00",
+      "end_exclusive": "2017-10-11 18:00:01",
+      "expected_rows": 172801
+    }
+  ],
+  "excluded_process_channels": [
+    "2_LS_001_AL",
+    "2_LS_002_AL",
+    "2_P_001_STATUS",
+    "2_P_002_STATUS"
+  ],
+  "missing_value_policy": {
+    "method": "causal forward fill",
+    "maximum_gap_seconds": 10,
+    "retain_missingness_indicators": true,
+    "carry_values_between_partitions": false,
+    "backward_fill": false,
+    "remaining_missing_values": "Retain as missing; exclude intersecting model windows"
+  },
+  "boundary_policy": "Exclude normal record at 2017-10-09 18:00:00; retain the identical first attack-period record",
+  "window_policy": {
+    "cross_partition_windows": false,
+    "window_length": "To be selected using development data",
+    "stride": "To be selected using development data"
+  },
+  "fitting_policy": {
+    "scaling": "Fit on detector_fit only",
+    "detector": "Fit initially on detector_fit only",
+    "context_checker": "Fit on context_fit using detector_fit scaling",
+    "score_and_context_calibration": "calibration only",
+    "policy_selection": "development only",
+    "reference": "Not used for gradient fitting or hyperparameter search; used by the fixed promotion policy",
+    "final_tests": "No hyperparameter selection using benign_test or original_attack_test"
+  }
+}

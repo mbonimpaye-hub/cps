@@ -1,0 +1,43 @@
+{
+  "stage": "exploratory development attribution",
+  "inputs": {
+    "governance_delivery/adaptation_governance/__init__.py": "4614771da13cf734e84f4a46ed2581e095cdbc1b5019db1e67ea611ce15acbe0",
+    "governance_delivery/adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+    "governance_delivery/adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+    "governance_delivery/swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+    "governance_delivery/swat_context.py": "438355ac6b2dee02299d5e7e9544f2c6097dead5de09e454a964b7f133aa4682",
+    "governance_delivery/swat_magnitude_context.py": "1eb0ef02fc9118ebdabc5ee734c31499c97431592f8e14b3d3af4348ef972521",
+    "governance_delivery/swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+    "governance_delivery/run_swat_poisoning.py": "1e8eb01c6bf898ea5a8c7fe5f65dadbb8eb6f85aa81224d236c54257429b2fd6",
+    "governance_delivery/run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+    "governance_delivery/swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+    "data/processed/swat/partitioned_scaled_v1/development.parquet": "4379152173c42567b8b72b83ec3e8fe4483480d21888ed7db47862a3026c14bd",
+    "data/processed/swat/partitioned_scaled_v1/metadata.json": "3dc0aebd5a29c18ed68f63922cae0f85d149dc55f6df65d1e5d7cae9240018e3",
+    "data/processed/swat/partitioned_scaled_v1/scaler_parameters.csv": "b8126d9d522bb7a2ae9858b9a7647033fb787bc2b68cbd3af526e05cc8e25017",
+    "outputs/integration/swat_detector_comparison_v1/provenance.json": "dab35a4f55b967e18c44b697ab14c8060508a28035c54c404629c20ce5049649",
+    "outputs/integration/swat_detector_comparison_v1/condition_grid.json": "160abf7bc9734333b15762e37c156056d4a9d4cb61af3fd86a77d0aef7a82945",
+    "outputs/integration/swat_detector_comparison_v1/numeric_references.npz": "c01b1cc6cfe9d2f8df4fcdb26c95bdcbc0f58d2db5ad97dfdc6a1aad271e7fca",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_model.bin": "378cdd70ee8c1668115a4d301f43933853daab01e2c4b8623077993f31d539af",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_configuration.json": "3e5819c357bd17131e5b463419615dea9449ea2160926359ff1a4deea2bcee6f",
+    "outputs/integration/swat_context_magnitude_v2/checker.bin": "1742ff1025aae3da1d7f64e34ed98704359fca3915e32399300789c888aceea2",
+    "outputs/integration/swat_context_magnitude_v2/checker_thresholds.json": "f4ef8ec4e580267920c5d94ef2000ad9a2ad0cc0a160312396543b6b9928a717",
+    "outputs/integration/swat_context_magnitude_v2/clean/context.parquet": "7645c19c34964de8fcc31c0b6f2f0b32d668d2f68a0edb582d8644037ff06272",
+    "outputs/integration/swat_context_magnitude_v2/clean/static/predictions.parquet": "d23c4b5f2326f7d9803c7bf8731d9cce1a2b436da4ffd2ce5fd15b2b1bf8f700"
+  },
+  "delivery": {
+    "EXPERIMENT_PROTOCOL.md": "ab7a1db10d9896ee2849ed0628b396abf26f3a91b4f5937ad921bb25ef700d8e",
+    "MANIFEST.json": "5801920578c3a81f14bedfb5c1476c077d8eb76ce1164ed6e43f74bd4ae39a7d",
+    "README.md": "db426069139ca17d81cb54cce7449b06711714b55cdceb9e39fd4df3a0d91a37",
+    "VALIDATION.json": "9f95f0ddbf578cf238fd83aa09127865bba11f12f3933e296b63309848906e2f",
+    "dependency_hashes.json": "008c5b54dba6ad18e2f370b38ca3cc78111e9bb2608312ada58d954f6294007b",
+    "run_ablation.py": "fdf5e28e3af2849ff35e3f9869d703f01d30ef0083cbdfd36294c9a205b93193",
+    "source_reconciliation.json": "4ad36c987ade19a9d627b6e22c5ec9d40b8cb9eb8071eba5093712338d44a891",
+    "tests/test_ablation.py": "0e9e77f9fa5dda815a6f9f104426b38bf081f6cc97efd7cc79ae4047cada71cd"
+  },
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  }
+}

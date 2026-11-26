@@ -1,0 +1,12 @@
+{
+  "PROTOCOL.md": "466f25f3037b6383a7117ad5924db4fec7602a9879e9dd52240e919e7938e12b",
+  "README.md": "857225bcce9943f116b5a00fe65c206a14996cead1f5019c46b09bfabf1ec03d",
+  "VALIDATION.txt": "df0a09e63e517555c7f250878b1ad55c19a6a04186539583788fec382e0e971a",
+  "expected_metadata/channels.csv": "631ddbfbf4b140c3497743b74d52b3dc38072e46daed9adbc25e4a14fc4d3de8",
+  "expected_metadata/partition_plan.csv": "bbc3dcc80e089b0ffb278920795bd627ed0a8b892bae15c85ceeeebe52b93d97",
+  "expected_metadata/scaler_parameters.csv": "4cfc0c91ff960b8c19a72feb556d06e38b7dccec45ac3849ea67d19894ebf25a",
+  "expected_metadata/summary.json": "191beb2cc2c95a3dd65950a9bf6413def58ca443795a6c9cc9d5dfbb7625aeeb",
+  "hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+  "run_baseline.py": "bece5f0f52ff7d0816b8d9d5014274288fddb96e33f3f876fe60c24b8d1e9fbf",
+  "tests/test_baseline.py": "36f337481d2d3bca81e0cb2245b30569419dd31516a47f419b63ef4b862e1f8e"
+}

@@ -1,0 +1,6 @@
+{
+  "adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+  "adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+  "swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe"
+}

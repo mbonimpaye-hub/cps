@@ -1,0 +1,10 @@
+{
+  "EXPERIMENT_PROTOCOL.md": "ab7a1db10d9896ee2849ed0628b396abf26f3a91b4f5937ad921bb25ef700d8e",
+  "README.md": "db426069139ca17d81cb54cce7449b06711714b55cdceb9e39fd4df3a0d91a37",
+  "VALIDATION.json": "9f95f0ddbf578cf238fd83aa09127865bba11f12f3933e296b63309848906e2f",
+  "VALIDATION.log": "56eb36da5d7785b089bb2d0da5707e7ed05a3e877c2366d7dc55246cf3131ff9",
+  "dependency_hashes.json": "008c5b54dba6ad18e2f370b38ca3cc78111e9bb2608312ada58d954f6294007b",
+  "run_ablation.py": "fdf5e28e3af2849ff35e3f9869d703f01d30ef0083cbdfd36294c9a205b93193",
+  "source_reconciliation.json": "4ad36c987ade19a9d627b6e22c5ec9d40b8cb9eb8071eba5093712338d44a891",
+  "tests/test_ablation.py": "0e9e77f9fa5dda815a6f9f104426b38bf081f6cc97efd7cc79ae4047cada71cd"
+}

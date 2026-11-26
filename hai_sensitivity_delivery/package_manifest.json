@@ -1,0 +1,9 @@
+{
+  "PROTOCOL.md": "3398bcae8954e363ede80680476e86cd2eaff7c26bdc41a5d661000454e5d654",
+  "README.md": "01c0454311750609da6bfbaf210eb4ae6e5f8fba8b15564472c2899422f67e12",
+  "VALIDATION.txt": "1ef7b01facb5281f36485c4c935ac949ec9747d059a5cac2835cb1cd23ba164a",
+  "expected_dependencies.json": "ae91006a6556eaec87c7cc47d2cdf86bf49e2aaf36e583b0dca02797d60ae7d1",
+  "hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+  "run_sensitivity.py": "d40f55f049aa4528d0a01753bccc38a081a9ad8da2012d0f640c312d3a1e52c8",
+  "tests/test_sensitivity.py": "d4c76ec62f4f74a56a41cb7a950242316c59cacdb66c90cd433e7d6a06e23ac2"
+}

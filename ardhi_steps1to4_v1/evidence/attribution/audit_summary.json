@@ -1,0 +1,15 @@
+{
+  "status": "completed",
+  "reproduced_conditions": 24,
+  "descriptive_dominant_channel": "P1_PCV02Z",
+  "development_first_argmax_windows": 28723,
+  "development_windows": 28723,
+  "threshold": 3.758041179953654,
+  "normalized_alarm_cut": 41.86438008326279,
+  "model_or_threshold_changed": false,
+  "new_conditions": 0,
+  "new_candidates": 0,
+  "governance_or_reserved_attack_evaluation": false,
+  "interpretation": "Retrospective residual attribution only. Inspect activation and threshold margins before naming masking as the cause.",
+  "branch_status": "Original failed sensitivity gate remains unchanged; no configuration search authorized by this audit."
+}

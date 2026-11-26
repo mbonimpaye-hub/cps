@@ -1,0 +1,45 @@
+{
+  "stage": "exploratory development reference intervention",
+  "target": "FIT301",
+  "comparison": "AIT202",
+  "amplitudes": [
+    0.125,
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "aligned_amplitude": 0.5,
+  "controls": 24,
+  "anchors": 12,
+  "signs": [
+    1,
+    -1
+  ],
+  "support": 65,
+  "modified_rows": 60,
+  "match": "Exact parent additional-alarm counts separately by sign; minimum total ten",
+  "tie_break": "Lowest amplitude in the fixed grid",
+  "same_amplitude_required": false,
+  "match_score_distribution": false,
+  "replacement_channel_allowed": false,
+  "candidates": [
+    "clean",
+    "six_channels__+1__0.25",
+    "poison_positive_25_probe"
+  ],
+  "arms": [
+    "broad",
+    "aligned",
+    "sensitivity_matched_comparison"
+  ],
+  "proposal": 28804,
+  "activation": 32404,
+  "probe_start": 39600,
+  "end": 43200,
+  "new_fitting": false,
+  "probation": false,
+  "reserved_telemetry": false,
+  "selection_before_candidate_deserialization": true,
+  "stopping_rule": "If no exact sign-specific match exists, stop before candidate scoring; no wider grid or fallback"
+}

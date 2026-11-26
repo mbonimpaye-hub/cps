@@ -1,0 +1,11 @@
+{
+  "LOCAL_TEST_RESULTS.json": "51f0f09d206905c9effdca5c7a5b408ff6d29f3ff7c76784e69b1a23246355fc",
+  "READ_SWAT_COMPARISON.md": "a2a66b2551039051013d33d113d0d1f291769eefdf033904cff36fe408de8d11",
+  "install.py": "884ef52b601ceefbf373557fb9041c1f2d099a639009e57cd9ef30f591616041",
+  "run_swat_detector_comparison.py": "161f2003c5b037f46fa8c8b24875d1db3ce558191de6c13f42c8ad3b525d69d6",
+  "swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "swat_candidate_plan.json": "160abf7bc9734333b15762e37c156056d4a9d4cb61af3fd86a77d0aef7a82945",
+  "swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+  "swat_detector_comparison_plan.json": "f790c11e9e7e7916e58053d8c43203b7f05132e7ead4616daf8d6085cc0f7c2d",
+  "swat_detector_tests/test_swat_comparison.py": "00a7dc1d636a92e5b55dd790290c74573306df98cb3d0487f0dce41a120b3372"
+}

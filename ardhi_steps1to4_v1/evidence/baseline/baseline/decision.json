@@ -1,0 +1,9 @@
+{
+  "clean_alarm_gate_pass": true,
+  "overall_limit": 0.02,
+  "four_hour_limit": 0.05,
+  "anomaly_sensitivity_evaluated": false,
+  "governance_evaluated": false,
+  "interpretation": "Clean stability only. Passing does not authorize a defense claim.",
+  "if_gate_fails": "Stop this fixed baseline branch; do not tune on development."
+}

@@ -1,0 +1,11 @@
+{
+  "DEPENDENCIES_SHA256.json": "506ec6f6ffdc282834bfa1a67ce2b2f05cdd0ff574e1bdb3fb4ff78a4f559de8",
+  "EVIDENCE_AUDIT.json": "fe44dfeb98d195570d0a6bd6d5dd663e274f2f0a4ab7c5884e7cd168d22411a3",
+  "LOCAL_TEST_RESULTS.json": "e3bf458a08dfe6aa0f52124de03791b76bf69b31f3462eeaeb7ab511675f509e",
+  "READ_SWAT_LIFECYCLE.md": "5f9e3cc4196c4672801a59d9b01e757e5d06084002bc7be1a789b8a123349cc5",
+  "install.py": "6789837bdc585330f3cb83d7d8b86ca07920bf8017df3d5f14da2e20308b8445",
+  "run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+  "swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+  "swat_lifecycle_tests/test_complete_runner.py": "859f604dd4f20793897363ca350362ce9013a56ca31ce379f708a59fe6ec99b4",
+  "swat_lifecycle_tests/test_swat_lifecycle.py": "2314b3259d94b27b54088ae5b9644d7f9a0542f6c8cfd44e5818f6999bd74831"
+}

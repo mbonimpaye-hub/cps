@@ -1,0 +1,63 @@
+{
+  "dependencies": {
+    "outputs/pilots/hai_ridge_baseline_v1/detector.pkl": "2a05d6951b9f243bf654eb7f8b6163b56cf5d688457a134ce87c0006ec21820e",
+    "outputs/pilots/hai_ridge_baseline_v1/configuration.json": "6bc9ff03bd0fa6cbff8920f7df66e79b98f76d9ec01d508d64713e8382a8ebd4",
+    "outputs/pilots/hai_ridge_baseline_v1/decision.json": "92fa690c5fbc7a82ade7643452546b7baae531965aad4e3181d9c9d94f4d6cb9",
+    "outputs/pilots/hai_ridge_baseline_v1/development_scores.parquet": "46d6d9c74a1e9d144ebb68378527802201287b2594f8c2ded18514cc3727034b",
+    "outputs/pilots/hai_ridge_baseline_v1/predictors.csv": "761b32645552e79f545f97a36da32d97b74ab6616e2b7e561661ed34f4378ad0",
+    "outputs/pilots/hai_ridge_baseline_v1/frozen_identity.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+    "outputs/pilots/hai_ridge_baseline_v1/output_manifest.json": "14354c886bb0dd6ad80b51f352b88811a9f5cfb8cb70425376eba31df5e8054b",
+    "data/processed/hai/prepared_v2/summary.json": "191beb2cc2c95a3dd65950a9bf6413def58ca443795a6c9cc9d5dfbb7625aeeb",
+    "data/processed/hai/prepared_v2/scaler_parameters.csv": "4cfc0c91ff960b8c19a72feb556d06e38b7dccec45ac3849ea67d19894ebf25a",
+    "data/processed/hai/prepared_v2/partition_plan.csv": "bbc3dcc80e089b0ffb278920795bd627ed0a8b892bae15c85ceeeebe52b93d97",
+    "data/processed/hai/prepared_v2/scaled/development/train3.parquet": "5c742832ec6a854e13b8b2b392a3941d5eefe4f98afa03adb4f014d9b8812668",
+    "configs/hai/ridge_baseline_v1/lock.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+    "hai_ridge_baseline_delivery/hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32"
+  },
+  "plan": {
+    "starts_seconds": [
+      43200,
+      129600,
+      216000
+    ],
+    "duration_seconds": 3600,
+    "range_fraction": 0.5,
+    "signs": [
+      -1,
+      1
+    ],
+    "single_targets": [
+      "P1_FT01",
+      "P3_FIT01"
+    ],
+    "six_channels": [
+      "P1_FT01",
+      "P1_LIT01",
+      "P1_PIT01",
+      "P2_SIT01",
+      "P3_FIT01",
+      "P4_ST_PT01"
+    ],
+    "minimum_additional_alarm_windows": 10,
+    "required_additional_fraction": 0.8,
+    "required_limited_passes_per_location": 2,
+    "required_bidirectional_single_locations": 2,
+    "score_atol": 1e-10,
+    "score_rtol": 1e-10
+  },
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "sources": {
+    "PROTOCOL.md": "3398bcae8954e363ede80680476e86cd2eaff7c26bdc41a5d661000454e5d654",
+    "README.md": "01c0454311750609da6bfbaf210eb4ae6e5f8fba8b15564472c2899422f67e12",
+    "expected_dependencies.json": "ae91006a6556eaec87c7cc47d2cdf86bf49e2aaf36e583b0dca02797d60ae7d1",
+    "hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+    "package_manifest.json": "7262580b78eda1e0debc87463ebb801645e0882276f62a5576e1465f5c8fbcd5",
+    "run_sensitivity.py": "d40f55f049aa4528d0a01753bccc38a081a9ad8da2012d0f640c312d3a1e52c8",
+    "tests/test_sensitivity.py": "d4c76ec62f4f74a56a41cb7a950242316c59cacdb66c90cd433e7d6a06e23ac2"
+  }
+}

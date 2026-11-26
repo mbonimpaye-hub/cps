@@ -1,0 +1,10 @@
+{
+  "install.py": "e3881796fdc0cbf30253b0c307fbfdabed7a185c5ac01645ddfc7956a5e18d91",
+  "swat_magnitude_context.py": "1eb0ef02fc9118ebdabc5ee734c31499c97431592f8e14b3d3af4348ef972521",
+  "run_swat_magnitude_admission.py": "e3fb02d962c0de38aeffcdea848e02b3848f17fe6906e41358b77e45d59ad6c5",
+  "swat_magnitude_dependencies.json": "0c434616d7525b67979684e78bb3112d3aa104dab362199d8f1f0d7d8591fb93",
+  "swat_magnitude_plan.json": "3df762ebb42a6752c44f6693419cc532d98897932980915d5138ec5146c7ef0c",
+  "READ_SWAT_MAGNITUDE.md": "3cd7f80b7d13513ad88d09095a059efcb015ea6c19c31eb0ca46746fd7962d64",
+  "swat_magnitude_tests/test_magnitude.py": "a0536202eb8ef50ee4c1aef2dcc71d0043a1308e6a47a7c9b3186c426d270d31",
+  "SWAT_MAGNITUDE_V2_VALIDATION.txt": "0a3a740a244721f64708ce4e1d6ede2e17b7d09ae8d25b6ef128bc13762b0a19"
+}

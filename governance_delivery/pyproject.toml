@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptation-governance-research"
+version = "0.1.0"
+requires-python = ">=3.10"
+description = "Causal adaptation governance lifecycle for research replay"
+
+[project.optional-dependencies]
+models = ["numpy", "scikit-learn"]
+
+[tool.setuptools.packages.find]
+include = ["adaptation_governance*"]

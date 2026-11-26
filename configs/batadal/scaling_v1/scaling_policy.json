@@ -1,0 +1,13 @@
+{
+  "fit_partition": "detector_fit",
+  "training_rows": 2880,
+  "rule": "Median/IQR; training range when IQR is too small; 1 for constants",
+  "iqr_tolerance": "max(1e-12, 1e-8 * training_range)",
+  "clipping": false,
+  "filling": false,
+  "output_numeric_dtype": "float64",
+  "all_channels_retained": true,
+  "reserved_partition_transformed": true,
+  "detector_fitting_or_evaluation": false,
+  "dataset04_read": false
+}

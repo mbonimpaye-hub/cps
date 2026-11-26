@@ -1,0 +1,11 @@
+{
+  "tests_passed": 17,
+  "complete_fixture_core_runs": 100,
+  "real_SWaT_experiment_executed_here": false,
+  "test_scope": "Generated fixtures with real ridge fitting, frozen checker interface, source preservation, timing, candidate identity, gate acceptance/rejection, missing evidence, pairing, lock tampering and attempt blocking",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "pyarrow": "26.0.0"
+}

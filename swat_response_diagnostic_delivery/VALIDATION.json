@@ -1,0 +1,17 @@
+{
+  "status": "passed",
+  "unit_and_integration_tests": 11,
+  "warnings_as_errors": true,
+  "complete_fixture_runner_passed": true,
+  "source_preservation_checked": true,
+  "future_data_isolation_checked": true,
+  "tampered_scores_rejected": true,
+  "real_swat_execution_here": false,
+  "production_initial_models_available_here": false,
+  "scope": "Generated fixtures and code verification only; real archived reproduction occurs on user machine",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "pyarrow": "26.0.0"
+}

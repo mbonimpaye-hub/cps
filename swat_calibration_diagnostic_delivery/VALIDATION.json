@@ -1,0 +1,11 @@
+{
+  "tests_passed": 10,
+  "complete_fixture_previous_ablation_runs": 100,
+  "complete_fixture_diagnostic_cells": 80,
+  "real_SWaT_diagnostic_executed_here": false,
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "scope": "Generated fixtures; real ridge fitting; common split, fixed-weight calibration pairs, future causality, input preservation, original-candidate reproduction, locks and repetition guards"
+}

@@ -1,0 +1,9 @@
+{
+  "READ_DETECTOR_COMPARISON.md": "8425988be9a3df1d77344703a704b6fe5c69d6a904e97003b631d41deae0893f",
+  "install.py": "195e4dad02c34d400fc3af958ce4c92f38c11dab6b444538be79516adf1289f3",
+  "detector_comparison_plan.json": "8359af533e0487d40a0302411faeb4af630212b5c822b12400e27d3e115fa914",
+  "LOCAL_TEST_RESULTS.json": "62176f4a8c5c2593c094155c3515d98a6791526f110ce782be59ea0b8a8137ac",
+  "bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "run_detector_comparison.py": "3be4edf72a7336097f8279c2b18c57ab16bb78bac77af65ba0e60afdb13cba68",
+  "detector_tests/test_detectors.py": "ba992eab1bf80a5735a8af92499b3b330f50c6d56cda28258f324a3855a2fb40"
+}

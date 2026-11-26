@@ -1,0 +1,13 @@
+{
+  "source_partition": "context_fit",
+  "chronological_fractions": [
+    0.7,
+    0.15,
+    0.15
+  ],
+  "fit_stride_samples": 10,
+  "neighbour_count_maximum": 5,
+  "qualification": "Positive skill against fitting-block median baseline in both validation blocks; each block must vary",
+  "calibration_or_development_used": false,
+  "unqualified_target_meaning": "Unsupported cross-channel check, not trusted telemetry"
+}

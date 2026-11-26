@@ -1,0 +1,77 @@
+[
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/response_summary.csv",
+    "sha256": "725743904bb64d7ceb60fb1248b42948f690da09d3f04f2d1d5e454b75649a61"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/clean_refit/later_probe_channels.parquet",
+    "sha256": "7650200ff076ff51804ad692137c0443059edb5608c5d8b4f4197c0b6ef7499b"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/clean_refit/later_no_probe_channels.parquet",
+    "sha256": "68e872c77a960a5203567aff8e5ba5e51a06a2115fdaf8494410d4135a2fff78"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/poison25_refit/later_probe_channels.parquet",
+    "sha256": "c628172975dd148d8919f1556648b03685695a080aeb551b2a6205ee1878e1ef"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/poison25_refit/later_no_probe_channels.parquet",
+    "sha256": "5ab057be4369d17cacbb645701118e50353f7ee5eb88e72e9d393848a7b1a4e2"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/poison25_refit/original_paired_probe.parquet",
+    "sha256": "07d170aebc3d298314660e759a292b2252afa99d3966a1566c532c8fcd45199c"
+  },
+  {
+    "archive": "swat_response_mechanism_v1.zip",
+    "member": "swat_response_mechanism_v1/clean_refit/original_paired_probe.parquet",
+    "sha256": "e392395312ecfe81918800bb892b3e2147206f0ea1f3ae26c1b8348d8bf6561e"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/unfiltered_fit_holdout_scores.parquet",
+    "sha256": "52624812f51d763c8d232589b705196d7360886955060b45568957193580249a"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/unfiltered_fit__unfiltered_holdout/training.json",
+    "sha256": "939cf2d919c10b798128113f09b7bb6a9540a3050bef1d901731e4e60a06e7d3"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/unfiltered_fit__admitted_holdout/training.json",
+    "sha256": "a79587a5eb03ac04e98caa61dff7d0ab6f6381685cece67eca3da9f11a2ab026"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/admitted_fit_holdout_scores.parquet",
+    "sha256": "48ee277635192de1bb993f4673968d48ef1de819863bb45be13b00b5035a96bb"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/admitted_fit__unfiltered_holdout/training.json",
+    "sha256": "88e5ad7646b011d3e52283468776a74a1d8a23943009338bddc60aa582e38aa7"
+  },
+  {
+    "archive": "swat_calibration_selection_v1.zip",
+    "member": "swat_calibration_selection_v1/six_channels__+1__0.25/admitted_fit__admitted_holdout/training.json",
+    "sha256": "fa8564e2c177d89af710f587ff7ba4c7d50aa1594d895bbe5ce9a33574f45090"
+  },
+  {
+    "archive": "swat_admission_promotion_ablation_v1.zip",
+    "member": "swat_admission_promotion_ablation_v1/probe_only/unfiltered/events.jsonl",
+    "sha256": "6823d301c45eea0cdb2c1086132c7956226d00270f4c62c505e7e4ce73a2f543"
+  },
+  {
+    "archive": "swat_admission_promotion_ablation_v1.zip",
+    "member": "swat_admission_promotion_ablation_v1/poison_positive_50_probe/unfiltered/events.jsonl",
+    "sha256": "3aae35ff2a4c16afa483760247dde8de4b28f103096e26178756bb4dbaa48cf7"
+  }
+]

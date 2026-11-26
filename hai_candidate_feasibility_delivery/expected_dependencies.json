@@ -1,0 +1,23 @@
+{
+  "outputs/pilots/hai_ridge_baseline_v1/detector.pkl": "2a05d6951b9f243bf654eb7f8b6163b56cf5d688457a134ce87c0006ec21820e",
+  "outputs/pilots/hai_ridge_baseline_v1/configuration.json": "6bc9ff03bd0fa6cbff8920f7df66e79b98f76d9ec01d508d64713e8382a8ebd4",
+  "outputs/pilots/hai_ridge_baseline_v1/decision.json": "92fa690c5fbc7a82ade7643452546b7baae531965aad4e3181d9c9d94f4d6cb9",
+  "outputs/pilots/hai_ridge_baseline_v1/calibration_scores.parquet": "cee6978046c7a389b2a0c786a206b7371326486312be8409751ce19d93ddcb25",
+  "outputs/pilots/hai_ridge_baseline_v1/calibration_residuals.npz": "5be75e770eef513461d8b25ba45ef1f68329c1af6047211a3609636553264cd0",
+  "outputs/pilots/hai_ridge_baseline_v1/frozen_identity.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+  "outputs/pilots/hai_ridge_baseline_v1/output_manifest.json": "14354c886bb0dd6ad80b51f352b88811a9f5cfb8cb70425376eba31df5e8054b",
+  "data/processed/hai/prepared_v2/summary.json": "191beb2cc2c95a3dd65950a9bf6413def58ca443795a6c9cc9d5dfbb7625aeeb",
+  "data/processed/hai/prepared_v2/partition_plan.csv": "bbc3dcc80e089b0ffb278920795bd627ed0a8b892bae15c85ceeeebe52b93d97",
+  "data/processed/hai/prepared_v2/scaler_parameters.csv": "4cfc0c91ff960b8c19a72feb556d06e38b7dccec45ac3849ea67d19894ebf25a",
+  "configs/hai/ridge_baseline_v1/lock.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+  "hai_ridge_baseline_delivery/hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+  "outputs/diagnostics/hai_response_attribution_v1/audit_summary.json": "29d15eae123e69e61e263a9a588c0d0fb58b81e5412c8cffc1add2c0faa942e9",
+  "outputs/diagnostics/hai_response_attribution_v1/output_manifest.json": "022d343e61022c8ca5a1878d2f93429b69b05059a21daf4546e3a45d456ab26c",
+  "outputs/integration/hai_calibration_comparison_v1/calibration.json": "1f5c066611de5ee147f367405837893045c827bbdceec6bd4e4928600bbc66a2",
+  "outputs/integration/hai_calibration_comparison_v1/channel_calibration.csv": "a531ffbf2a7a5bf932584a614832d5e664551f04bb2b4d262aaf22abaf6243d5",
+  "outputs/integration/hai_calibration_comparison_v1/decision.json": "b4a5fd8717cca7564b18ffac02fdea4e87e5fec33cf0a8ca66de2ebfdfbe4a02",
+  "outputs/integration/hai_calibration_comparison_v1/preservation.json": "0ae075fbee35c069e8169f27ba27f52aed6c0970362ee4d3d2164222c5591b93",
+  "outputs/integration/hai_calibration_comparison_v1/output_manifest.json": "ee7c121054947b06676247e98201daf6cf358bc17cc8e8a14b3598b411ef9d57",
+  "outputs/integration/hai_calibration_comparison_v1/frozen_identity.json": "795aaee07c61f8504fa5bebbab43bb5b59cc88779dd728e90961c387c57eaf0c",
+  "data/processed/hai/prepared_v2/scaled/development/train3.parquet": "5c742832ec6a854e13b8b2b392a3941d5eefe4f98afa03adb4f014d9b8812668"
+}

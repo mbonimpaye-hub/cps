@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "purpose": "Frozen initial SWaT ridge recorded-attack sensitivity; no fitting or adaptation",
+  "grid": "first source timestamp +64+10k seconds; exclude missing endpoints and any 65-second support crossing a gap",
+  "primary_labels": "Literal Normal=False, Attack=True, A ttack=True; any positive in inclusive endpoint-64..endpoint",
+  "events": "35 normalized contiguous workbook episodes; alarm endpoint within interval; no extension or point adjustment",
+  "secondary": "36 timed attack-list entries; five untimed entries excluded from timed denominator; correct only start-year of IDs37..41 to2016; preserve original fields and ID41 end discrepancy; unlisted episode retained in primary",
+  "no_clipping": true,
+  "no_filling": true,
+  "no_threshold_search": true,
+  "expected_audit": {
+    "rows": 449919,
+    "label_counts": {
+      "Normal": 395298,
+      "Attack": 54584,
+      "A ttack": 37
+    },
+    "first": "2015-12-28 10:00:00",
+    "last": "2016-01-02 14:59:59",
+    "step_counts": {
+      "1.0": 449917,
+      "82.0": 1
+    },
+    "normalized_episodes": 35
+  }
+}

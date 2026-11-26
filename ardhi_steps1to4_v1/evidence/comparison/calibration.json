@@ -1,0 +1,12 @@
+{
+  "thresholds": {
+    "archived_global": 3.758041179953654,
+    "matched_global": 3.7594946703253878,
+    "channel_calibrated": 1.399615009435823
+  },
+  "first_windows": 4531,
+  "second_windows": 4531,
+  "purged_windows": 5,
+  "source_boundary_row": 136080,
+  "predictor_weights_changed": false
+}

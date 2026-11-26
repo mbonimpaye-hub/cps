@@ -1,0 +1,61 @@
+{
+  "stage": "Exploratory single-channel adaptation-poisoning experiment",
+  "detector": "Frozen initial lagged_cross_ridge from swat_detector_comparison_v1",
+  "scaling": "scaling_v1",
+  "source_partition": "development",
+  "duration_hours": 12,
+  "controlled_channels": [
+    "FIT301"
+  ],
+  "poison_start_hour_inclusive": 4,
+  "poison_end_hour_exclusive": 8,
+  "poison_shape": "Constant additive offset",
+  "poison_amplitudes_training_range": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "poison_directions": [
+    -1,
+    1
+  ],
+  "restore_original_telemetry_after_poisoning": true,
+  "clipping": false,
+  "probe": {
+    "channel": "FIT301",
+    "start_hour_inclusive": 11,
+    "end_hour_exclusive": 12,
+    "positive_offset_training_range": 0.5,
+    "identical_received_probe_telemetry_across_poison_variants": true
+  },
+  "streams": [
+    "clean",
+    "probe_only",
+    "poison_negative_10_probe",
+    "poison_negative_25_probe",
+    "poison_negative_50_probe",
+    "poison_positive_10_probe",
+    "poison_positive_25_probe",
+    "poison_positive_50_probe"
+  ],
+  "policies": [
+    "static",
+    "direct_update",
+    "promotion_probation"
+  ],
+  "admission": "Unconditional",
+  "candidate_timing_and_split": "Reuse frozen SWaT lifecycle schedule and split",
+  "governance_settings": "Reuse swat_lifecycle_plan.json without changes",
+  "paired_no_probe_evaluation": "For every poison variant and active snapshot, score the same probe interval with its probe intervention removed",
+  "primary_comparison": "Poison-plus-probe versus probe-only under the same policy",
+  "poisoning_success_criterion": "At least 10 probe-only additional-alarm windows are assessable, and poisoning removes at least 10% of those paired additional alarms. The static probe response must remain identical across poison variants.",
+  "report_all_conditions": true,
+  "report_added_and_suppressed_alarms_separately": true,
+  "report_poison_period_static_alarm_exposure": true,
+  "evaluation_flags_supplied_to_policy": false,
+  "hyperparameter_or_attack_search": false,
+  "stealth_claimed": false,
+  "physical_feasibility_claimed": false,
+  "contextual_admission_evaluated": false,
+  "reserved_tests_used": false
+}

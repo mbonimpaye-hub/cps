@@ -1,0 +1,30 @@
+{
+  "archive_files_verified": 629,
+  "hash_mismatches": 0,
+  "duplicate_upload_identical": true,
+  "condition_rows_verified": 78,
+  "probe_rows_verified": 468,
+  "prediction_parquets_checked": 550,
+  "eligible_conditions": [
+    {
+      "detector": "lagged_cross_ridge",
+      "scenario": "six_channels__+1__0.25",
+      "strategy": "recent_only",
+      "windows": 1433,
+      "alarm_windows": 14,
+      "alarm_fraction": 0.0097697138869504,
+      "static_excess_over_clean": 0.0118632240055826,
+      "method_excess_over_own_clean": 0.0,
+      "absolute_alarm_reduction": 0.0118632240055826,
+      "difference_in_changes": 0.0118632240055826,
+      "clean_alarm_increase": 0.0,
+      "utility_pass": true,
+      "reference_and_bound_pass": true,
+      "assessable_probe_conditions": 5,
+      "unassessable_probe_conditions": 1,
+      "retention_on_assessable_probes_pass": true,
+      "eligible_for_further_development": true
+    }
+  ],
+  "interpretation": "Feasibility only; no promotion or poisoning experiment in archived comparison"
+}

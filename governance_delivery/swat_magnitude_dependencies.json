@@ -1,0 +1,12 @@
+{
+  "run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+  "swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+  "run_swat_poisoning.py": "1e8eb01c6bf898ea5a8c7fe5f65dadbb8eb6f85aa81224d236c54257429b2fd6",
+  "swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+  "adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+  "adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+  "adaptation_governance/__init__.py": "4614771da13cf734e84f4a46ed2581e095cdbc1b5019db1e67ea611ce15acbe0",
+  "swat_context.py": "438355ac6b2dee02299d5e7e9544f2c6097dead5de09e454a964b7f133aa4682",
+  "run_swat_context_admission.py": "5b73156fb09b0f6f8c985d9ea27b1041e119515323bce96a6ccde61b7fc3d32e"
+}

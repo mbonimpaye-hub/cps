@@ -1,0 +1,10 @@
+{
+  "0": {
+    "threshold": 1.0,
+    "sha256": "1007d7ae34be6829b2925d439535dcd7543cbc6535244b56ab5c2ec11911a757"
+  },
+  "1": {
+    "threshold": 1.0,
+    "sha256": "573bbe75ba3a9ac93a096132c0ab0584a887170586d28b4b4bd0fbda5c9f53be"
+  }
+}

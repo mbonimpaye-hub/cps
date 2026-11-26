@@ -1,0 +1,18 @@
+{
+  "fit_partition": "detector_fit",
+  "fit_rows": 345600,
+  "process_channels": 123,
+  "transformation": "(value - training_median) / scale",
+  "primary_scale": "training interquartile range",
+  "zero_IQR_fallback": "training maximum minus minimum",
+  "constant_channel_scale": 1.0,
+  "clipping": false,
+  "missingness_indicators_scaled": false,
+  "timestamps_used_as_features": false,
+  "other_partitions_used_for_fitting": false,
+  "version": 2,
+  "near_zero_IQR_rule": "Use training range when IQR <= 1e-6 * training range",
+  "relative_IQR_tolerance": 1e-06,
+  "reason": "Prevent unstable division by near-zero IQR",
+  "source": "Previously saved detector_fit statistics only"
+}

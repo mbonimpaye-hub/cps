@@ -1,0 +1,72 @@
+{
+  "dependencies": {
+    "outputs/pilots/hai_ridge_baseline_v1/detector.pkl": "2a05d6951b9f243bf654eb7f8b6163b56cf5d688457a134ce87c0006ec21820e",
+    "outputs/pilots/hai_ridge_baseline_v1/configuration.json": "6bc9ff03bd0fa6cbff8920f7df66e79b98f76d9ec01d508d64713e8382a8ebd4",
+    "outputs/pilots/hai_ridge_baseline_v1/decision.json": "92fa690c5fbc7a82ade7643452546b7baae531965aad4e3181d9c9d94f4d6cb9",
+    "outputs/pilots/hai_ridge_baseline_v1/calibration_scores.parquet": "cee6978046c7a389b2a0c786a206b7371326486312be8409751ce19d93ddcb25",
+    "outputs/pilots/hai_ridge_baseline_v1/calibration_residuals.npz": "5be75e770eef513461d8b25ba45ef1f68329c1af6047211a3609636553264cd0",
+    "outputs/pilots/hai_ridge_baseline_v1/frozen_identity.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+    "outputs/pilots/hai_ridge_baseline_v1/output_manifest.json": "14354c886bb0dd6ad80b51f352b88811a9f5cfb8cb70425376eba31df5e8054b",
+    "data/processed/hai/prepared_v2/summary.json": "191beb2cc2c95a3dd65950a9bf6413def58ca443795a6c9cc9d5dfbb7625aeeb",
+    "data/processed/hai/prepared_v2/partition_plan.csv": "bbc3dcc80e089b0ffb278920795bd627ed0a8b892bae15c85ceeeebe52b93d97",
+    "data/processed/hai/prepared_v2/scaler_parameters.csv": "4cfc0c91ff960b8c19a72feb556d06e38b7dccec45ac3849ea67d19894ebf25a",
+    "configs/hai/ridge_baseline_v1/lock.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+    "hai_ridge_baseline_delivery/hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+    "outputs/diagnostics/hai_response_attribution_v1/audit_summary.json": "29d15eae123e69e61e263a9a588c0d0fb58b81e5412c8cffc1add2c0faa942e9",
+    "outputs/diagnostics/hai_response_attribution_v1/output_manifest.json": "022d343e61022c8ca5a1878d2f93429b69b05059a21daf4546e3a45d456ab26c",
+    "data/processed/hai/prepared_v2/original/benign_test/train3.parquet": "e28fe504bb23bf8296b074305cae6da577e6e6c2f6548046c14df0f5ecefcf3b",
+    "data/processed/hai/prepared_v2/scaled/benign_test/train3.parquet": "f561196b0056583ee8d763f59cafe636d5bb050fc37c0908ac60a62c093c4ce9"
+  },
+  "plan": {
+    "starts_seconds": [
+      28800,
+      86400,
+      144000
+    ],
+    "duration_seconds": 3600,
+    "range_fraction": 0.5,
+    "signs": [
+      -1,
+      1
+    ],
+    "single_targets": [
+      "P1_FT01",
+      "P3_FIT01"
+    ],
+    "six_channels": [
+      "P1_FT01",
+      "P1_LIT01",
+      "P1_PIT01",
+      "P2_SIT01",
+      "P3_FIT01",
+      "P4_ST_PT01"
+    ],
+    "maximum_clean_alarm_fraction": 0.02,
+    "maximum_four_hour_alarm_fraction": 0.05,
+    "maximum_clean_increase_vs_matched": 0.005,
+    "required_additional_fraction": 0.8,
+    "minimum_additional_windows": 10,
+    "required_limited_passes_per_location": 2,
+    "required_bidirectional_single_locations": 2,
+    "minimum_mean_limited_gain_vs_matched": 0.1,
+    "score_atol": 1e-10,
+    "score_rtol": 1e-10
+  },
+  "environment": {
+    "python": "3.13.12",
+    "numpy": "2.5.4",
+    "pandas": "3.0.6",
+    "sklearn": "1.9.1"
+  },
+  "sources": {
+    "PROTOCOL.md": "b1c58237e780c18998e6aef74508a62466e3dfa303cf7977a8a194535385e277",
+    "README.md": "d365d06df7011c31f30e3fa3d535834a950b7ec2148f647d8fce41e2e1174193",
+    "calibration_rules.py": "41251ca7975cacec5c8728bed99f4fdf251f80682b084754c5a6979d6775b845",
+    "expected_dependencies.json": "f764cf3a209a99022ce8c4885cbec6e8a3e0a3501584f5472b56b1741435221e",
+    "hai_ridge.py": "f2736963556619e79591f733c9638b0f4f250cc90848551eac867e783abcaa32",
+    "package_manifest.json": "2116a985cab79cfe7e72c1240c8ed04c1be42d4781ef8b07ce8b66834d56003f",
+    "run_comparison.py": "cf64671472b20fda8803ae8b00e54a92f749cce987525209cb22dbcb8e09f3a0",
+    "tests/test_comparison.py": "b5f0daec907533282c7409378c93e57694f4e1464670f8c9b92eec53db5237ce"
+  },
+  "stage": "One exploratory correction with prospective reserved-normal scoring; prior development outcomes known."
+}

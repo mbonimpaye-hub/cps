@@ -1,0 +1,219 @@
+{
+  "stage": "retrospective sensitivity of three saved candidates",
+  "settings": [
+    [
+      "baseline",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "step_0.02",
+      {
+        "step": 0.02,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "step_0.05",
+      {
+        "step": 0.05,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "step_0.2",
+      {
+        "step": 0.2,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "anchor_0.02",
+      {
+        "step": 0.1,
+        "anchor": 0.02,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "anchor_0.05",
+      {
+        "step": 0.1,
+        "anchor": 0.05,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "benefit_0",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.0,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "benefit_0.00282485875706",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.002824858757062147,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "benefit_0.00564971751412",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.005649717514124294,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "benefit_0.00847457627119",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.00847457627118644,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "disagreement_0.00282485875706",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.002824858757062147,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "disagreement_0.00564971751412",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.005649717514124294,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "normal_increase_0.0833333333333",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.08333333333333333,
+        "control_loss": 0.0,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ],
+    [
+      "control_loss_0.0416666666667",
+      {
+        "step": 0.1,
+        "anchor": 0.25,
+        "normal_increase": 0.005,
+        "control_loss": 0.041666666666666664,
+        "minimum_control": 0.25,
+        "shadow_increase": 0.005,
+        "disagreement": 0.1,
+        "benefit": 0.001,
+        "minimum_pairs": 100
+      }
+    ]
+  ],
+  "cases": {
+    "clean_refit": "clean",
+    "shift25_refit": "six_channels__+1__0.25",
+    "poison25_refit": "poison_positive_25_probe"
+  },
+  "thresholds_changed": false,
+  "horizons_changed": false,
+  "model_fitting": false,
+  "telemetry_scoring": false,
+  "deployment": false,
+  "probation": false,
+  "selection": "Fixed clean, positive-25% six-channel shift and FIT301 poison candidates",
+  "equality_reporting_tolerance": 1e-12,
+  "inputs": {
+    "swat_response_mechanism_v1.zip": "19fc58889e08e59b64a74792312bbced3b46753d8da63b266c3af1f1658a73df",
+    "swat_admission_promotion_ablation_v1.zip": "308221192fc2a7be48d88049f788322573ec420ac37759efff6380033834e44e"
+  },
+  "code_sha256": "296b23dd5059353e15ab8b9322c44a488183b8a8bffe995f10d316db6242e297"
+}

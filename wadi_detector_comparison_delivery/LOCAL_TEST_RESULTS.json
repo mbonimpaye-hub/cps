@@ -1,0 +1,13 @@
+{
+  "tests_run": 11,
+  "failures": 0,
+  "errors": 0,
+  "warnings_as_errors": true,
+  "command": "python -W error -m unittest discover -s detector_tests -v",
+  "data": "Synthetic fixtures including complete project; no real WADI detector comparison executed",
+  "python": "3.12.14",
+  "numpy": "2.3.5",
+  "pandas": "2.2.3",
+  "sklearn": "1.8.0",
+  "pyarrow": "26.0.0"
+}

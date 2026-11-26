@@ -1,0 +1,7 @@
+{
+  "tests_passed": 8,
+  "test_seconds": 66.559,
+  "python": "3.12.14",
+  "actual_swat_experiment_executed": false,
+  "validation_scope": "Generated temporary project; completed prior ablation, all18 planned cells, exactly1 additional fit,3 known gate reproductions, original input preservation, tamper rejection before attempt and repeat blocking. Software verification, not defense effectiveness."
+}

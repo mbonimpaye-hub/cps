@@ -1,0 +1,37 @@
+{
+  "probe_only": [
+    {
+      "sequence": 6472,
+      "time": 32404,
+      "event": "candidate_rejected",
+      "active_version": 0,
+      "candidate_version": 1,
+      "reason": "shadow_guard",
+      "evidence_valid": true,
+      "metrics": {
+        "windows": 354,
+        "parent_alarm_fraction": 0.005649717514124294,
+        "candidate_alarm_fraction": 0.005649717514124294,
+        "disagreement": 0.0
+      }
+    }
+  ],
+  "poison_positive_50_probe": [
+    {
+      "sequence": 5752,
+      "time": 28804,
+      "event": "candidate_rejected",
+      "active_version": 0,
+      "candidate_version": 1,
+      "reason": "reference_guard",
+      "metrics": {
+        "parent_normal_alarm": 0.08333333333333333,
+        "candidate_normal_alarm": 0.9166666666666666,
+        "parent_control_recall": 1.0,
+        "candidate_control_recall": 1.0,
+        "normal_windows": 12,
+        "control_windows": 24
+      }
+    }
+  ]
+}

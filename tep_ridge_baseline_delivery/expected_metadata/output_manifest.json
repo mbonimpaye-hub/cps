@@ -1,0 +1,19 @@
+{
+  "channels.csv": "ced2b3677898a5db2b57ac52474aed51be8140c5e60e5fa9b2f4003e02647924",
+  "original/benign_test.parquet": "9342d8f474d6c34acf79be121c69d24de19c643a12bd02a7d615f633fe9616aa",
+  "original/calibration.parquet": "1e1e7d114344251eb596263026c4aa5081dfd1f285784e3f61de33946baeab63",
+  "original/context_fit.parquet": "68ff63630f838e118c3187f1cac1293302d1c37957bf6ab6dce51bd90456122a",
+  "original/detector_fit.parquet": "b25a30119093e36db57b4b33cb6b7ac876f2867156459d836f8544f4ca8120b3",
+  "original/development.parquet": "9f1758e1aa194c07d865c278c1d58693a1e3d361938546400a82c5492a8e9348",
+  "original/protected_reference.parquet": "cd20a52720954356deb4b20030ec10b27a7a6752d040863b75c9be790f4a8190",
+  "partition_plan.csv": "4da4e84c48fbaf9c741057fb51117f01db5a5814548e50412a431fba3870e68f",
+  "runs.csv": "67d09fdf5ffdb7db5c036583edc6a4db456a6cc5cba904572266dba1a96a70a9",
+  "scaled/benign_test.parquet": "042aaf5223defba668372d5b1df3f0b4e872995965e3b6d2292024d90202e0a9",
+  "scaled/calibration.parquet": "c0c661f6f420a8e2d298952492738e4a2b5e3eac8137a05f3042dd753dcd7c02",
+  "scaled/context_fit.parquet": "dc291fde793bf253532fbc15a3575d107d1f084b58b4160a8f9f934ef9a2b5d3",
+  "scaled/detector_fit.parquet": "52cb8fc0e27d77845558c18f6c70a0282cd9b3b066872ec3d402e7f053c092f6",
+  "scaled/development.parquet": "2e507c2be7d095d8b598f90c724af4fa9f052c68a49d24cac187b218c8fa6bc4",
+  "scaled/protected_reference.parquet": "6113a28fb0a2889f983e386877e48188f3a63038abfec9076e64caf5c22bc2f4",
+  "scaler_parameters.csv": "687c58fc0c42b0e5b227cfd54a2228e005eadefc0b017aebeec9fc022c4dfc95",
+  "summary.json": "7dc8c8f6043437a5eb77b843671122f35c63fa506625cc9adefe9ff0b17e5df1"
+}

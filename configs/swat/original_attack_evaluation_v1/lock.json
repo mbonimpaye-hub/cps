@@ -1,0 +1,43 @@
+{
+  "inputs_sha256": {
+    "data/raw/swat/SWaT_Dataset_Attack_v0.xlsx": "6cc72c24425453879bac1565cae4c6f35ad585a578510ab2a27b325d1bac2e8d",
+    "data/raw/swat/List_of_attacks_Final.xlsx": "bca6426cd7adb467037069c5ebb159857899f7c18d73479ad49d7fa7f8dcfb7e",
+    "data/processed/swat/partitioned_scaled_v1/metadata.json": "3dc0aebd5a29c18ed68f63922cae0f85d149dc55f6df65d1e5d7cae9240018e3",
+    "configs/swat/scaling_v1/scaler_parameters.csv": "b8126d9d522bb7a2ae9858b9a7647033fb787bc2b68cbd3af526e05cc8e25017",
+    "outputs/integration/swat_detector_comparison_v1/provenance.json": "dab35a4f55b967e18c44b697ab14c8060508a28035c54c404629c20ce5049649",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_model.bin": "378cdd70ee8c1668115a4d301f43933853daab01e2c4b8623077993f31d539af",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_configuration.json": "3e5819c357bd17131e5b463419615dea9449ea2160926359ff1a4deea2bcee6f",
+    "governance_delivery/run_swat_attack_evaluation.py": "dc376d4582eec02ce3c1b06ee46c2701b38619f1cd7838ba4535c6bbdcadc3cc",
+    "governance_delivery/swat_attack_protocol_v1.json": "a5d0a8bb2fe3c6ed78280e547c05fbe2750a87368829826911fa119c5f1c90ff",
+    "governance_delivery/swat_attack_dependencies.json": "ca8a0fcf0024a391e648214d80609525192acc25193f37888d430303e1fa14da",
+    "governance_delivery/swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+    "governance_delivery/adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+    "governance_delivery/adaptation_governance/__init__.py": "4614771da13cf734e84f4a46ed2581e095cdbc1b5019db1e67ea611ce15acbe0"
+  },
+  "protocol": {
+    "version": 1,
+    "purpose": "Frozen initial SWaT ridge recorded-attack sensitivity; no fitting or adaptation",
+    "grid": "first source timestamp +64+10k seconds; exclude missing endpoints and any 65-second support crossing a gap",
+    "primary_labels": "Literal Normal=False, Attack=True, A ttack=True; any positive in inclusive endpoint-64..endpoint",
+    "events": "35 normalized contiguous workbook episodes; alarm endpoint within interval; no extension or point adjustment",
+    "secondary": "36 timed attack-list entries; five untimed entries excluded from timed denominator; correct only start-year of IDs37..41 to2016; preserve original fields and ID41 end discrepancy; unlisted episode retained in primary",
+    "no_clipping": true,
+    "no_filling": true,
+    "no_threshold_search": true,
+    "expected_audit": {
+      "rows": 449919,
+      "label_counts": {
+        "Normal": 395298,
+        "Attack": 54584,
+        "A ttack": 37
+      },
+      "first": "2015-12-28 10:00:00",
+      "last": "2016-01-02 14:59:59",
+      "step_counts": {
+        "1.0": 449917,
+        "82.0": 1
+      },
+      "normalized_episodes": 35
+    }
+  }
+}

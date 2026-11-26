@@ -1,0 +1,91 @@
+{
+  "status": "completed",
+  "rules": [
+    {
+      "rule": "archived_global",
+      "clean_alarm_fraction": 0.0068940303964067475,
+      "clean_stability_pass": true,
+      "clean_increase_vs_matched": 0.001253460072073954,
+      "sensitivity_pass": false,
+      "limited_passes_by_location": {
+        "28800": 0,
+        "86400": 0,
+        "144000": 0
+      },
+      "single_target_results": [
+        {
+          "channel": "P1_FT01",
+          "bidirectional_pass_locations": 0,
+          "single_target_pass": false
+        },
+        {
+          "channel": "P3_FIT01",
+          "bidirectional_pass_locations": 0,
+          "single_target_pass": false
+        }
+      ],
+      "mean_limited_additional_fraction": 0.0003129890453834116,
+      "joint_pass": false
+    },
+    {
+      "rule": "matched_global",
+      "clean_alarm_fraction": 0.005640570324332793,
+      "clean_stability_pass": true,
+      "clean_increase_vs_matched": 0.0,
+      "sensitivity_pass": false,
+      "limited_passes_by_location": {
+        "28800": 0,
+        "86400": 0,
+        "144000": 0
+      },
+      "single_target_results": [
+        {
+          "channel": "P1_FT01",
+          "bidirectional_pass_locations": 0,
+          "single_target_pass": false
+        },
+        {
+          "channel": "P3_FIT01",
+          "bidirectional_pass_locations": 0,
+          "single_target_pass": false
+        }
+      ],
+      "mean_limited_additional_fraction": 0.0003129890453834116,
+      "joint_pass": false
+    },
+    {
+      "rule": "channel_calibrated",
+      "clean_alarm_fraction": 0.013265785762782681,
+      "clean_stability_pass": true,
+      "clean_increase_vs_matched": 0.007625215438449888,
+      "sensitivity_pass": true,
+      "limited_passes_by_location": {
+        "28800": 4,
+        "86400": 4,
+        "144000": 4
+      },
+      "single_target_results": [
+        {
+          "channel": "P1_FT01",
+          "bidirectional_pass_locations": 3,
+          "single_target_pass": true
+        },
+        {
+          "channel": "P3_FIT01",
+          "bidirectional_pass_locations": 0,
+          "single_target_pass": false
+        }
+      ],
+      "mean_limited_additional_fraction": 0.6610328638497652,
+      "joint_pass": true
+    }
+  ],
+  "limited_gain_vs_matched": 0.6607198748043818,
+  "recovery_demonstrated_on_fixed_synthetic_controls": false,
+  "model_refitted": false,
+  "governance_evaluated": false,
+  "original_attack_telemetry_read": false,
+  "reserved_normal_scored": true,
+  "defense_effectiveness_established": false,
+  "stopping_rule": "No configuration search. A failed correction stays failed; a pass requires a separate utility/poisoning protocol."
+}

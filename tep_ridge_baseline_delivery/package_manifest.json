@@ -1,0 +1,14 @@
+{
+  "README.md": "51609d1e1de034485fcb2c96c0422545c0121f5d75b913a75e1ef539ba40c9f1",
+  "VALIDATION.txt": "09f1999013a6366bd9188c9d628f140ab84b81fd40d1576b0c12dd72cf460143",
+  "expected_metadata/channels.csv": "ced2b3677898a5db2b57ac52474aed51be8140c5e60e5fa9b2f4003e02647924",
+  "expected_metadata/output_manifest.json": "38bef1f0780526946bd6109914d43ab4e4d5a445098d69db53632c1f6bbd565e",
+  "expected_metadata/partition_plan.csv": "4da4e84c48fbaf9c741057fb51117f01db5a5814548e50412a431fba3870e68f",
+  "expected_metadata/runs.csv": "67d09fdf5ffdb7db5c036583edc6a4db456a6cc5cba904572266dba1a96a70a9",
+  "expected_metadata/scaler_parameters.csv": "687c58fc0c42b0e5b227cfd54a2228e005eadefc0b017aebeec9fc022c4dfc95",
+  "expected_metadata/summary.json": "7dc8c8f6043437a5eb77b843671122f35c63fa506625cc9adefe9ff0b17e5df1",
+  "protocol.json": "b8ec9081b3d94ba99d5649c405b62168ddcc1259669c6fcb6692191e43dea1ff",
+  "run_baseline.py": "94c18b7f036d3c03cd5e5dd91514427e807f62f4b40c81803ba07828672c1e0b",
+  "tep_ridge.py": "0c5299f2d313bf8b57faeb94e3951699b54fc3b1b11d300ed18fb145bd2cd302",
+  "tests/test_baseline.py": "4c8a283f005a9ce063a96589655376fbccf764a4cbe2117bce8f4409bb5cd9d6"
+}

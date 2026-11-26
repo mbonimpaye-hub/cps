@@ -1,0 +1,8 @@
+{
+  "run_candidate_feasibility.py": "2707fe405d8755807ff44e6501d92e861a83d0b64205d6a86a6b9e314f9a472d",
+  "READ_CANDIDATE_FEASIBILITY.md": "084f5571e3e79913ec59b64f993a465a41daf6f9cbed9fd15b8cb07ea0525c9a",
+  "install.py": "d62d0c309f35a062c90cd2e657e8b6514e46149a1271ef8e2ca9617c726a47df",
+  "candidate_plan.json": "60ff85fc1b61ec2de063a7692c7de0aeda59b0033f753bd21118170842471752",
+  "LOCAL_TEST_RESULTS.json": "e3b9c8401405f3a46245982f5e5e88a3a8075a1b2274b8d703b4455f475110dc",
+  "feasibility_tests/test_feasibility.py": "7acb67f57287d7154c66eb964c0f77c036ab413991129a48f699cde250605c96"
+}

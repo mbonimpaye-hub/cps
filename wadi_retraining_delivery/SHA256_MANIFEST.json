@@ -1,0 +1,8 @@
+{
+  "run_wadi_retraining.py": "2dc0c63d85a23e59397ffc5fbbbaf636bf89d1c8cd18309c73d789f9154d02a8",
+  "READ_WADI_RETRAINING.md": "0a4436c56e65b26c44463b5cb867b397d3d4097c7a1a635c63375b25c4f022f8",
+  "install.py": "a041b4798e7bd9a1fe808d9a77c224bd25267079678254ed96650a74b155bb4c",
+  "wadi_context_bridge.py": "784de231134c6ed3e6691c24e8ac4f4a5491b572c2e526316b34db829aa48fd0",
+  "LOCAL_TEST_RESULTS.json": "9ffa697b848117c4fc9b3f0273ff0cb226dfd36661a8bb5931dab53ff480d556",
+  "retraining_tests/test_retraining.py": "02bac3a16ade6cc83fc3000f0a83487a4fa6ecabfeadb21720a23251b390e610"
+}

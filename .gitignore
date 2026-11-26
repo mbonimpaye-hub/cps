@@ -1,0 +1,22 @@
+
+# Local data, environments, and generated artifacts
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+/data/
+*.joblib
+*.pkl
+*.pickle
+*.zip
+*.tar
+*.tar.gz
+*.7z

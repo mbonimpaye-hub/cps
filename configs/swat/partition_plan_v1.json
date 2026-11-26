@@ -1,0 +1,61 @@
+{
+  "version": 1,
+  "status": "Defined before SWaT detector experiments",
+  "audit_source": "outputs/audit/swat_normal_20261021T172721_770088Z/summary.json",
+  "partitions": [
+    {
+      "name": "detector_fit",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-22 16:30:00",
+      "end_exclusive": "2015-12-24 04:30:00",
+      "expected_rows": 129600
+    },
+    {
+      "name": "context_fit",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-24 04:30:00",
+      "end_exclusive": "2015-12-25 04:30:00",
+      "expected_rows": 86400
+    },
+    {
+      "name": "calibration",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-25 04:30:00",
+      "end_exclusive": "2015-12-26 04:30:00",
+      "expected_rows": 86400
+    },
+    {
+      "name": "protected_reference",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-26 04:30:00",
+      "end_exclusive": "2015-12-26 16:30:00",
+      "expected_rows": 43200
+    },
+    {
+      "name": "development",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-26 16:30:00",
+      "end_exclusive": "2015-12-27 16:30:00",
+      "expected_rows": 86400
+    },
+    {
+      "name": "benign_test",
+      "source": "SWaT_Dataset_Normal_v1.xlsx",
+      "start_inclusive": "2015-12-27 16:30:00",
+      "end_exclusive": "2015-12-28 10:00:00",
+      "expected_rows": 63000
+    }
+  ],
+  "sampling_interval_seconds": 1,
+  "retain_all_51_channels": true,
+  "additional_startup_removal": false,
+  "missing_value_filling_required": false,
+  "scaler_fit_partition": "detector_fit",
+  "windows_cross_partition_boundaries": false,
+  "final_test_used_for_model_or_policy_selection": false,
+  "attack_workbook": {
+    "file": "SWaT_Dataset_Attack_v0.xlsx",
+    "role": "Reserved original-attack evaluation",
+    "partitioning_pending_telemetry_audit": true
+  }
+}

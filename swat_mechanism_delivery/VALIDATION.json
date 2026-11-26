@@ -1,0 +1,8 @@
+{
+  "tests_passed": 12,
+  "fixture_test_seconds": 49.209,
+  "test_command": "python -W error -m unittest discover -s tests -v",
+  "python": "3.12.14",
+  "actual_swat_evaluation_performed": false,
+  "validation_scope": "Generated-fixture software verification including complete saved-artifact runner, archived trajectory reproduction, source preservation, tamper rejection and repeat blocking; not empirical mechanism confirmation."
+}

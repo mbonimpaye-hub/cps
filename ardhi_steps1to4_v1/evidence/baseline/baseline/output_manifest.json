@@ -1,0 +1,15 @@
+{
+  "calibration_residuals.npz": "5be75e770eef513461d8b25ba45ef1f68329c1af6047211a3609636553264cd0",
+  "calibration_scores.parquet": "cee6978046c7a389b2a0c786a206b7371326486312be8409751ce19d93ddcb25",
+  "configuration.json": "6bc9ff03bd0fa6cbff8920f7df66e79b98f76d9ec01d508d64713e8382a8ebd4",
+  "contributors.csv": "6d01edf4015dae0990b1d8f9caf60ec14c54f64070febdb577df1634880271a5",
+  "decision.json": "92fa690c5fbc7a82ade7643452546b7baae531965aad4e3181d9c9d94f4d6cb9",
+  "detector.pkl": "2a05d6951b9f243bf654eb7f8b6163b56cf5d688457a134ce87c0006ec21820e",
+  "development_residuals.npz": "b0640aa08f3a74dac3e61bac6abb9a3b7e4635387e54d225dbee02548bf9460c",
+  "development_scores.parquet": "46d6d9c74a1e9d144ebb68378527802201287b2594f8c2ded18514cc3727034b",
+  "fit_windows.csv": "edcf5ec3a5178cf4c453cfa3343d0decc3cb04a0ec6a2109575a0f48b4deb528",
+  "four_hour_blocks.csv": "738f8ab5c394a3e937c0240504afd7409d15495b142997f1dd9f34247215616f",
+  "frozen_identity.json": "fb14ceb6332664fe2f72ef259af98df8d6f27cd7c05b50d7f2ab752fe540ffb6",
+  "predictors.csv": "761b32645552e79f545f97a36da32d97b74ab6616e2b7e561661ed34f4378ad0",
+  "summary.csv": "234a3f783a10965d34601fda06319b776d3775b67693aaf668e9d52f3e71786d"
+}

@@ -1,0 +1,8 @@
+{
+  "audit_summary.json": "29d15eae123e69e61e263a9a588c0d0fb58b81e5412c8cffc1add2c0faa942e9",
+  "baseline_residuals.csv": "a9a2fa3842a4f63c4040fa891dcea0456112b49f76d84d659ba38e4babdc1eda",
+  "channel_responses.csv": "6a4e9b01c1a1da561fc1ddfc00d997646664c8fd799ecc9fd90cf7014b5f1aaf",
+  "frozen_identity.json": "7be11cfea99724fce505e04c5fe77b3b58b2e58443e7d8863cae7d4406bbe161",
+  "response_summary.csv": "9b51f62dd97c1794cba72595b58aecdba976d8fdee5141fccef6b98509ed925e",
+  "window_attribution.parquet": "c39a3416111c8394346e185821baef08e39be1d7154037a6a2bbea7b5f7c5784"
+}

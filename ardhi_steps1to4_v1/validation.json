@@ -1,0 +1,16 @@
+{
+  "original_input_sha256": "13a8a44ceb5c71db72193308b6926a01b51cff1650682b8c72d2ec9857be5b55",
+  "abstract_words": 200,
+  "original_citation_commands": 56,
+  "all_original_citations_preserved": true,
+  "original_labels_preserved": 108,
+  "new_labels": 3,
+  "original_tables_retained": 16,
+  "total_tables": 18,
+  "original_numeric_table_rows_preserved": true,
+  "balanced_braces_and_environments": true,
+  "full_IEEE_Access_compilation": false,
+  "reason": "Class, bibliography and other figure assets not provided",
+  "matched_reference_local_execution": "pending",
+  "reserved_cohort_identity_reconciliation": "pending local saved-output audit"
+}

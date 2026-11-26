@@ -1,0 +1,10 @@
+{
+  "README.md": "4731fede3e113f2944e2777d462bc720eb2ef7aa6c9936d7648720fc137c115a",
+  "VALIDATION.json": "948077f6b5ab24a71c7d12e26c8f069a6200d7fdca89a801a80c393617cf587b",
+  "adaptation_governance/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+  "run_diagnostic.py": "147d0aa83f82ef3391211cc7d7eb1ad915490a8618a9331250e86ee2f15fc2f1",
+  "swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+  "tests/test_diagnostic.py": "16aef40d41400bdd0e81d30e22d31dda53151bb3ebff3486dcfcac5a26bdfae7"
+}

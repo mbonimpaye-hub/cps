@@ -1,0 +1,305 @@
+[
+  {
+    "file": "scripts/audit_wadi.py",
+    "lines": 179,
+    "functions": [
+      "audit"
+    ]
+  },
+  {
+    "file": "scripts/audit_wadi_annotations.py",
+    "lines": 51,
+    "functions": [
+      "serialize"
+    ]
+  },
+  {
+    "file": "scripts/audit_wadi_channel_types.py",
+    "lines": 95,
+    "functions": []
+  },
+  {
+    "file": "scripts/check_wadi_detector_positive_controls.py",
+    "lines": 190,
+    "functions": [
+      "features"
+    ]
+  },
+  {
+    "file": "scripts/check_wadi_numeric_range.py",
+    "lines": 65,
+    "functions": []
+  },
+  {
+    "file": "scripts/checkpoint_research.py",
+    "lines": 285,
+    "functions": [
+      "sha256"
+    ]
+  },
+  {
+    "file": "scripts/combine_wadi_context_checks.py",
+    "lines": 143,
+    "functions": []
+  },
+  {
+    "file": "scripts/compare_wadi_aggregation.py",
+    "lines": 488,
+    "functions": [
+      "unpack",
+      "aggregate",
+      "channel_result",
+      "matrix_result",
+      "classify",
+      "combine"
+    ]
+  },
+  {
+    "file": "scripts/compare_wadi_residual_magnitude.py",
+    "lines": 530,
+    "functions": [
+      "unpack",
+      "aggregate",
+      "channel_result",
+      "matrix_result",
+      "classify",
+      "combine"
+    ]
+  },
+  {
+    "file": "scripts/create_wadi_development_interventions.py",
+    "lines": 182,
+    "functions": []
+  },
+  {
+    "file": "scripts/define_wadi_partitions.py",
+    "lines": 117,
+    "functions": []
+  },
+  {
+    "file": "scripts/diagnose_wadi_cross_channel.py",
+    "lines": 132,
+    "functions": []
+  },
+  {
+    "file": "scripts/diagnose_wadi_temporal_residuals.py",
+    "lines": 99,
+    "functions": []
+  },
+  {
+    "file": "scripts/fill_wadi_partitions.py",
+    "lines": 128,
+    "functions": []
+  },
+  {
+    "file": "scripts/fit_wadi_scaler.py",
+    "lines": 101,
+    "functions": []
+  },
+  {
+    "file": "scripts/index_wadi_pilot_windows.py",
+    "lines": 133,
+    "functions": []
+  },
+  {
+    "file": "scripts/label_wadi_attack_intervals.py",
+    "lines": 164,
+    "functions": []
+  },
+  {
+    "file": "scripts/pilot_wadi_channel_iforest.py",
+    "lines": 419,
+    "functions": [
+      "channel_features",
+      "observed_windows",
+      "score_frame",
+      "save_scores",
+      "evaluate"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_channel_iforest_v2.py",
+    "lines": 428,
+    "functions": [
+      "channel_features",
+      "observed_windows",
+      "transform_scores",
+      "score_frame",
+      "save_scores",
+      "evaluate"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_cross_channel_checker_v1.py",
+    "lines": 376,
+    "functions": [
+      "load",
+      "cross_predictors",
+      "cross_valid",
+      "valid_history",
+      "score"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_cross_channel_checker_v2.py",
+    "lines": 372,
+    "functions": [
+      "load",
+      "cross_predictors",
+      "cross_valid",
+      "valid_history",
+      "score"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_isolation_forest.py",
+    "lines": 177,
+    "functions": [
+      "features"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_isolation_forest_v2.py",
+    "lines": 177,
+    "functions": [
+      "features"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_pca.py",
+    "lines": 349,
+    "functions": [
+      "features",
+      "observed",
+      "score",
+      "evaluate"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_pca_adaptation_control.py",
+    "lines": 237,
+    "functions": [
+      "detector_scores"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_state_checker.py",
+    "lines": 215,
+    "functions": [
+      "score",
+      "window_counts"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_temporal_checker.py",
+    "lines": 296,
+    "functions": [
+      "load",
+      "predictors",
+      "valid_history",
+      "score"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_temporal_checker_v2.py",
+    "lines": 299,
+    "functions": [
+      "load",
+      "predictors",
+      "valid_history",
+      "score"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_temporal_checker_v3.py",
+    "lines": 315,
+    "functions": [
+      "load",
+      "predictors",
+      "valid_history",
+      "score"
+    ]
+  },
+  {
+    "file": "scripts/pilot_wadi_threshold_adaptation.py",
+    "lines": 213,
+    "functions": []
+  },
+  {
+    "file": "scripts/pilot_wadi_threshold_adaptation_v2.py",
+    "lines": 216,
+    "functions": []
+  },
+  {
+    "file": "scripts/pilot_wadi_threshold_promotion.py",
+    "lines": 248,
+    "functions": []
+  },
+  {
+    "file": "scripts/prepare_wadi_partitions.py",
+    "lines": 243,
+    "functions": []
+  },
+  {
+    "file": "scripts/prepare_wadi_poison_replay.py",
+    "lines": 323,
+    "functions": [
+      "find_variant",
+      "decide",
+      "combine"
+    ]
+  },
+  {
+    "file": "scripts/qualify_wadi_cross_channel.py",
+    "lines": 175,
+    "functions": [
+      "examples"
+    ]
+  },
+  {
+    "file": "scripts/reconcile_wadi_events.py",
+    "lines": 154,
+    "functions": []
+  },
+  {
+    "file": "scripts/replay_wadi_threshold_poisoning.py",
+    "lines": 322,
+    "functions": []
+  },
+  {
+    "file": "scripts/scale_wadi_partitions.py",
+    "lines": 119,
+    "functions": []
+  },
+  {
+    "file": "scripts/scale_wadi_partitions_v2.py",
+    "lines": 119,
+    "functions": []
+  },
+  {
+    "file": "scripts/score_wadi_development_interventions.py",
+    "lines": 175,
+    "functions": []
+  },
+  {
+    "file": "scripts/screen_wadi_context_probes.py",
+    "lines": 386,
+    "functions": [
+      "predictor_result",
+      "decision",
+      "combine"
+    ]
+  },
+  {
+    "file": "scripts/screen_wadi_probe_suite.py",
+    "lines": 213,
+    "functions": [
+      "summaries"
+    ]
+  },
+  {
+    "file": "scripts/update_experiment_register.py",
+    "lines": 143,
+    "functions": []
+  }
+]

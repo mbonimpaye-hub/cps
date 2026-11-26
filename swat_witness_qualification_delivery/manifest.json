@@ -1,0 +1,7 @@
+{
+  "README.md": "e5e46fedb2155e8c8cab5156ef855bdf67b58652426f3a097352fa39b67f721f",
+  "VALIDATION.json": "30822de0fb6cca66d5a91a60360befaf38ce063583720ee1a48e95141b00f6b5",
+  "VALIDATION.log": "959263984576b444abecc3051e7e4cdf880c8e949c2801faf4d1c096a5f2a6f0",
+  "run_qualification.py": "47240c5b6e458cd7c1e5225c62fef835b365d6b730a0a762df9ccad9b7da875e",
+  "tests/test_qualification.py": "e25b14fe7c3bf8ae226c5f604f1b5922f2e19de235c9e1bded8e44b69ef5499f"
+}

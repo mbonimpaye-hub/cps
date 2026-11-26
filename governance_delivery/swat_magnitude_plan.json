@@ -1,0 +1,21 @@
+{
+  "stage": "Single final exploratory magnitude scoring revision for SWaT development branch",
+  "predictors": "Reuse saved v1 checker.bin; no predictor refitting, removal, qualification change, or neighbour change",
+  "normalization": "max(first-half calibration residual q95, 0.001 times first-half calibration target range, 1e-12)",
+  "window_score": "log1p(max absolute residual / fixed scale across qualified predictors and 60 seconds)",
+  "thresholds": "Second calibration half .95 admission and .995 rejection, higher quantile; strict greater rejects",
+  "state_missingness_training_lifecycle": "Unchanged v1 implementation and existing governance config",
+  "conditions": "Same 20 streams and 4 policies; 80 runs, 24 paired poison comparisons, 48 shift utility rows, 288 offline shift probe results",
+  "unchanged_controls": "Require exact saved v1 predictions for static, fixed_unconditional, split_control in every stream",
+  "stopping_rule": "After this full-grid run, close scoring development branch regardless of outcome; proceed to BATADAL inventory",
+  "exploratory_after_known_counterexample": true,
+  "reserved_test_evaluation": false,
+  "configuration_search": false,
+  "limitations": [
+    "Withholding all adaptation is not a useful-defense result",
+    "Normalization floor is a fixed numerical convention, not a physical sensor-noise model",
+    "Maximum aggregation can still be dominated by one predictor",
+    "Clean admission and benign utility can deteriorate",
+    "No guarantee of physical feasibility or security generalization"
+  ]
+}

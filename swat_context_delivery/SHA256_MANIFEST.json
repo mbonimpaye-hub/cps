@@ -1,0 +1,10 @@
+{
+  "install.py": "fe1b595cbeca4ec60c0c9b22b9c312932a3ab711f56da19196ddbb3746493261",
+  "swat_context.py": "438355ac6b2dee02299d5e7e9544f2c6097dead5de09e454a964b7f133aa4682",
+  "run_swat_context_admission.py": "5b73156fb09b0f6f8c985d9ea27b1041e119515323bce96a6ccde61b7fc3d32e",
+  "swat_context_dependencies.json": "96dd7bac9943cc36aef3c5b50e6db8920190256ce976734c05188296ff295cec",
+  "swat_context_plan.json": "40fb436c9d1344a96c9bf045dde796af8cfebf194d4f6d2b7053ee66161f38a1",
+  "READ_SWAT_CONTEXT.md": "4051720e4464ec5f41cc99017336c2303ad604c45a1a4b239be66e328187b400",
+  "swat_context_tests/test_context.py": "ff526567be141376b9eabacb62082427b4ff22dec5a5cc7ff56fe4540fedc977",
+  "VALIDATION.txt": "e3c4017724fe6527692b8f7691cf6d086b489e80f2c9bfb19fc78c0d8e60bd09"
+}

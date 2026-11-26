@@ -1,0 +1,63 @@
+{
+  "stage": "Fixed exploratory TEP normal-training baseline and synthetic sensitivity screen",
+  "model": {
+    "support_samples": 60,
+    "stride": 10,
+    "lags": [
+      1,
+      5
+    ],
+    "neighbours": 5,
+    "ridge_alpha": 1.0,
+    "residual_quantile": 0.95,
+    "residual_floor": 0.01,
+    "channel_quantile": 0.99,
+    "channel_floor": 0.01,
+    "threshold_quantile": 0.99,
+    "alarm_comparison": "strictly_greater",
+    "primary_rule": "channel_calibrated",
+    "clean_overall_limit": 0.02,
+    "clean_run_limit": 0.05,
+    "required_clean_run_fraction": 0.9,
+    "probe_start_sample": 201,
+    "probe_end_sample": 400,
+    "offset_training_range_fraction": 0.5,
+    "probe_additional_fraction": 0.8,
+    "minimum_additional_alarms": 10,
+    "required_limited_cases_per_run": 2,
+    "required_run_fraction": 0.8,
+    "single_targets": [
+      "xmeas_1",
+      "xmeas_7"
+    ],
+    "six_channels": [
+      "xmeas_1",
+      "xmeas_2",
+      "xmeas_3",
+      "xmeas_4",
+      "xmeas_5",
+      "xmeas_6"
+    ]
+  },
+  "calibration_split": "Whole calibration runs sorted by identifier: first floor(n/2) C1 channel scales, remaining C2 thresholds",
+  "eligibility": "More than 20 unique detector-fit values; no replacement search",
+  "fitting": "All run-bounded endpoints in detector_fit; maximum 9000 on audited 200 x 500 samples",
+  "temporal_support": "60 sample conservative support; actual lagged inputs use only other channels at lags 1 and 5",
+  "targets": "All eligible channels among 52; metadata never features",
+  "probes": "Each of 50 development runs: samples 201..400 inclusive, plus/minus 0.5 detector-fit raw range. Two singles, fixed first-six group, all eligible targets broad diagnostic",
+  "probe_cohort": "Only endpoints with entire conservative 60-sample support within intervention; 15 per audited run",
+  "primary_clean_gate": "Overall <=2% alarms AND at least 90% of runs <=5% alarms",
+  "primary_sensitivity_gate": "At least 80% of runs pass >=2/6 limited conditions AND one predeclared single passes both signs in >=80% of runs; case requires >=80% additional alarms and >=10 additional alarms",
+  "broad_probes_count_toward_gate": false,
+  "global_comparator_used_for_selection": false,
+  "no_search": true,
+  "if_primary_clean_fails": "Do not score probes; close fixed branch",
+  "if_primary_sensitivity_fails": "Close fixed branch; no modified amplitudes/neighbours/thresholds",
+  "new_fault_or_reserved_evaluation": false,
+  "governance_evaluated": false,
+  "limitations": [
+    "Simulation run groups not proven independent",
+    "Offsets do not establish physical feasibility or real fault sensitivity",
+    "HAI-informed prospective calibration choice, not a retrospective rescue on TEP"
+  ]
+}

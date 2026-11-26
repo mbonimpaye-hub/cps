@@ -1,0 +1,19 @@
+{
+  "stage": "bounded exploratory detector comparison after failed IF feasibility",
+  "detectors": ["lagged_cross_ridge", "small_autoencoder"],
+  "configurations_per_detector": 1,
+  "seed": 42,
+  "initial_fit_windows_maximum": 10000,
+  "initial_autoencoder_epochs": 20,
+  "candidate_autoencoder_epochs": 10,
+  "autoencoder_hidden_layers": [64, 16, 64],
+  "initial_threshold_quantile": 0.99,
+  "maximum_full_development_alarm_fraction": 0.02,
+  "minimum_limited_probe_additional_fraction": 0.8,
+  "minimum_limited_probe_cases_passing": 2,
+  "limited_probes": ["six_above", "six_below", "single_flow_plus_0.5", "single_flow_minus_0.5"],
+  "threads": 2,
+  "early_stopping_or_hyperparameter_search": false,
+  "admission_or_promotion": false,
+  "final_test_access": false
+}

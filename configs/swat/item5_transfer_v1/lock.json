@@ -1,0 +1,79 @@
+{
+  "protocol": {
+    "stage": "exploratory development extension",
+    "episodes": [
+      [
+        0,
+        43200
+      ],
+      [
+        43200,
+        86400
+      ]
+    ],
+    "exclude": [
+      "FIT101",
+      "FIT301"
+    ],
+    "poison": [
+      14400,
+      28800,
+      0.25
+    ],
+    "probe": [
+      39600,
+      43200,
+      0.5
+    ],
+    "proposal": 28804,
+    "activation": 32404,
+    "probation_deadline": 36004,
+    "policies": [
+      "static",
+      "unconditional",
+      "lifecycle"
+    ],
+    "max_fits": 8,
+    "utility": {
+      "minimum_static_excess_alarm_fraction": 0.01,
+      "minimum_absolute_alarm_reduction": 0.01,
+      "minimum_difference_in_changes": 0.01,
+      "maximum_clean_alarm_increase": 0.005
+    }
+  },
+  "targets": [
+    "LIT101",
+    "FIT201"
+  ],
+  "inputs": {
+    "data/processed/swat/partitioned_scaled_v1/metadata.json": "3dc0aebd5a29c18ed68f63922cae0f85d149dc55f6df65d1e5d7cae9240018e3",
+    "data/processed/swat/partitioned_scaled_v1/scaler_parameters.csv": "b8126d9d522bb7a2ae9858b9a7647033fb787bc2b68cbd3af526e05cc8e25017",
+    "data/processed/swat/partitioned_scaled_v1/development.parquet": "4379152173c42567b8b72b83ec3e8fe4483480d21888ed7db47862a3026c14bd",
+    "outputs/integration/swat_detector_comparison_v1/provenance.json": "dab35a4f55b967e18c44b697ab14c8060508a28035c54c404629c20ce5049649",
+    "outputs/integration/swat_detector_comparison_v1/condition_grid.json": "160abf7bc9734333b15762e37c156056d4a9d4cb61af3fd86a77d0aef7a82945",
+    "outputs/integration/swat_detector_comparison_v1/numeric_references.npz": "c01b1cc6cfe9d2f8df4fcdb26c95bdcbc0f58d2db5ad97dfdc6a1aad271e7fca",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_model.bin": "378cdd70ee8c1668115a4d301f43933853daab01e2c4b8623077993f31d539af",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_configuration.json": "3e5819c357bd17131e5b463419615dea9449ea2160926359ff1a4deea2bcee6f",
+    "governance_delivery/swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+    "outputs/integration/swat_admission_promotion_ablation_v1/input_lock.json": "668206b48e47e827906811a9d3802d421ed7527ada436f7c9ca1b51b836d68c1"
+  },
+  "dependencies": {
+    "governance_delivery/adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+    "governance_delivery/adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+    "governance_delivery/swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+    "governance_delivery/swat_magnitude_context.py": "1eb0ef02fc9118ebdabc5ee734c31499c97431592f8e14b3d3af4348ef972521",
+    "governance_delivery/swat_context.py": "438355ac6b2dee02299d5e7e9544f2c6097dead5de09e454a964b7f133aa4682",
+    "governance_delivery/swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+    "governance_delivery/run_swat_poisoning.py": "1e8eb01c6bf898ea5a8c7fe5f65dadbb8eb6f85aa81224d236c54257429b2fd6",
+    "governance_delivery/run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+    "governance_delivery/swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+    "swat_ablation_delivery/run_ablation.py": "fdf5e28e3af2849ff35e3f9869d703f01d30ef0083cbdfd36294c9a205b93193"
+  },
+  "code": "2e77f136b9c9d01bd3546ea4141d969e2983128c7695def24fe258d1cf54b767",
+  "versions": [
+    "3.13.12",
+    "2.5.4",
+    "3.0.6",
+    "1.9.1"
+  ]
+}

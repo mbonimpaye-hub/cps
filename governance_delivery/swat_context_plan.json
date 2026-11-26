@@ -1,0 +1,29 @@
+{
+  "stage": "Exploratory after observing poisoning counterexample",
+  "context_fit": "70/15/15 qualification; positive MSE skill vs fitting-block median in both varying validation blocks; then refit full context",
+  "temporal": "own lags 1..5, Ridge alpha 1, StandardScaler",
+  "cross": "top five absolute fitting-block correlations among other variable numeric channels; current and previous values; frozen sets",
+  "reference": "first calibration half sampled every 10 seconds; exact midpoint residual ranks",
+  "score": "maximum rank across qualified targets and 60-second window",
+  "thresholds": "second calibration half: .95 admit and .995 reject, higher quantile; strict greater rejects",
+  "states": "all non-measurement channels: context-observed values and transitions; unknown quarantines",
+  "missingness": "65-second support; unavailable evidence quarantines",
+  "split": "admitted recent rows, chronological 80/20 holdout, purge raw overlap; minimum 100 fit and 30 calibration",
+  "conditions": "20 streams, 4 policies; six fixed poisons and all twelve legitimate-shift conditions",
+  "policies": [
+    "static",
+    "fixed_unconditional",
+    "split_control",
+    "contextual"
+  ],
+  "governance": "unchanged existing config; one proposal at 28804",
+  "limitations": [
+    "Not confirmatory security evaluation",
+    "Context not independent of detector",
+    "No attack-specific feature selection",
+    "No reserved-test evaluation",
+    "All negative outcomes must be reported"
+  ],
+  "legitimate_shift_sensitivity": "Six offline paired probes per shift and policy; final active snapshot, no policy access",
+  "reporting": "Report all 80 runs, 24 poison paired effects, 48 utility rows, and 288 shift probe rows"
+}

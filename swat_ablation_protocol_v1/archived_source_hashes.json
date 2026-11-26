@@ -1,0 +1,9 @@
+{
+  "protocol_code/governance_delivery/adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+  "protocol_code/governance_delivery/run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+  "protocol_code/governance_delivery/run_swat_context_admission.py": "5b73156fb09b0f6f8c985d9ea27b1041e119515323bce96a6ccde61b7fc3d32e",
+  "protocol_code/governance_delivery/run_swat_magnitude_admission.py": "e3fb02d962c0de38aeffcdea848e02b3848f17fe6906e41358b77e45d59ad6c5",
+  "protocol_code/governance_delivery/swat_magnitude_context.py": "1eb0ef02fc9118ebdabc5ee734c31499c97431592f8e14b3d3af4348ef972521",
+  "protocol_code/governance_delivery/swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+  "protocol_sources/ARDHI_Collaboration/Eunice_Likotiko(2).pdf": "90a152a9965ef7b922c4564b49fad7b1b5016575c0b26b0948c03604eafdd811"
+}

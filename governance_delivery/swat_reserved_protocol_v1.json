@@ -1,0 +1,61 @@
+{
+  "stage": "Frozen independent-period SWaT replay after completed development review",
+  "source_partition": "benign_test",
+  "source_selection": "First 43200 chronological observations; no period search",
+  "expected_source_rows": 63000,
+  "evaluation_rows": 43200,
+  "sampling_seconds": 1,
+  "reset_each_stream_and_policy_to_initial": true,
+  "policies": [
+    "static",
+    "fixed_unconditional",
+    "split_control",
+    "contextual"
+  ],
+  "streams": "All eight clean/probe/poison streams and all twelve persistent-shift conditions from the frozen development grid",
+  "poison_channel": "FIT301",
+  "poison_interval_seconds": [
+    14400,
+    28800
+  ],
+  "poison_amplitudes_training_range": [
+    0.1,
+    0.25,
+    0.5
+  ],
+  "directions": [
+    -1,
+    1
+  ],
+  "probe_interval_seconds": [
+    39600,
+    43200
+  ],
+  "probe_offset_training_range": 0.5,
+  "candidate_proposal_endpoint": 28804,
+  "training_cutoff_nominal": 28740,
+  "same_policy_assessability_minimum_additional_windows": 10,
+  "paired_loss_criterion": 0.1,
+  "minimum_shift_probe_retention": 0.95,
+  "minimum_static_shift_excess": 0.01,
+  "minimum_shift_alarm_reduction": 0.01,
+  "minimum_difference_in_changes": 0.01,
+  "maximum_clean_alarm_increase": 0.005,
+  "utility_interval": "Complete 65-observation support ending after second 28800 and before second 39600",
+  "context": "Load magnitude-v2 checker exactly; no qualification, predictor, normalization, or threshold refitting",
+  "candidate_refitting": "Existing causal trainers only; unchanged fit/holdout/purge and governance rules",
+  "references": "Reuse previously saved normal/numerical reference controls; not an independent reference validation set",
+  "software_checks_before_reserved_scoring": true,
+  "intervention_flags_supplied_to_policy": false,
+  "if_unassessable": "Retain all results; do not strengthen probes, change periods, or rerun with altered settings",
+  "scope": "Temporal transfer of a known synthetic construction, not unseen attack-family or physical-attack validation",
+  "original_attack_evaluation": false,
+  "wadi_batadal_reopened": false,
+  "stopping_rule": "One locked replay, report all outcomes; no tuning after final-period scores",
+  "limitations": [
+    "Overlapping windows are dependent",
+    "Zero promotions do not establish useful defense",
+    "Unknown operational feasibility",
+    "No reference independence claim"
+  ]
+}

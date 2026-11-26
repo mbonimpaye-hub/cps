@@ -1,0 +1,8 @@
+{
+  "tests": 6,
+  "passed": 6,
+  "elapsed_seconds": 7.725,
+  "warnings_as_errors": true,
+  "complete_24_condition_synthetic_project": true,
+  "actual_swat_poisoning_run": false
+}

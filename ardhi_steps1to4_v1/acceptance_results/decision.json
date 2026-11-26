@@ -1,0 +1,13 @@
+{
+  "status": "completed",
+  "settings": 14,
+  "candidate_assessments": 42,
+  "unequal_useful_poison_acceptance_settings": 0,
+  "joint_discriminating_settings": 0,
+  "baseline_engine_decisions_reproduced": 3,
+  "actual_policy_deployments": 0,
+  "stage": "retrospective promotion-only decision emulation on known development data",
+  "horizons_and_probation_varied": false,
+  "reference_designs_varied": false,
+  "inference": "Finite-setting result; not impossibility for other observables or policies"
+}

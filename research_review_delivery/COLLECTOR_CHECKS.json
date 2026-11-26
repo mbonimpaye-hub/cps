@@ -1,0 +1,10 @@
+{
+  "checks": [
+    "Missing records are reported and an archive is created",
+    "Saved prediction timestamps aggregate into correct four-hour blocks",
+    "CSV False parses as false"
+  ],
+  "passed": true,
+  "data": "Synthetic fixtures; actual Mac records not collected here",
+  "new_model_experiments_performed": false
+}

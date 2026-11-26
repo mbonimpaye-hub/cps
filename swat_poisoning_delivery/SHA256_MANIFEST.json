@@ -1,0 +1,10 @@
+{
+  "LOCAL_TEST_RESULTS.json": "eed3f4dba56c3d0f31dded13bc0eb274d13580f6701bb509eaeafe7f2a4d278d",
+  "READ_SWAT_POISONING.md": "5d59e154f85bdfdffe487b0a44834b164f8887e870d201a32eb61c31d5bcfc3f",
+  "install.py": "3351d5b2a7f368b290386d2bc04d4c46b0bb88861f7cb6919bc8d956226f4666",
+  "run_swat_poisoning.py": "1e8eb01c6bf898ea5a8c7fe5f65dadbb8eb6f85aa81224d236c54257429b2fd6",
+  "swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+  "swat_poisoning_dependencies.json": "a4a7ab0b63e2b6d2f50e7359849a8530cd73645f9009c6b61d7659b66ab0865e",
+  "swat_poisoning_protocol_reference.json": "a6bb3197fdddc6dfcbb58b5ceb24b4e8a02c52fe00db83938c9feb0c96d6a5a2",
+  "swat_poisoning_tests/test_poisoning.py": "919eb88a9e9fe808e6b864ec6b46b64a582deaac2de2a2879c284ee7f0d3c4b2"
+}

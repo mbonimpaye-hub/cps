@@ -1,0 +1,9 @@
+{
+  "RATIONALE.md": "92ee77e4273f6dd106fdecf16e7b466703ab4188fc36e8190018754b7d697774",
+  "README.md": "db15ebc9b4911a3909c9bf2179169d94d7f98eef77119db0113245479ada1e01",
+  "VALIDATION.json": "e88975bbedfda78ddd374d791bdfd520abf336a5548eb9ae741246b52a97c16f",
+  "VALIDATION.log": "d17e9bba24a6dc1d3c5f746838832eecb3c34ce7db3a4bb975e8339a919542ab",
+  "dependencies.json": "b9e494c139ca0810adedbe79ec167174c916665b22fc1bb2fc907e8cd925718a",
+  "run_calibration.py": "8430f454723fe0113ece4daf056363d81f0218b24c868992403e1c22d595043d",
+  "tests/test_calibration.py": "8168db52e7bfb4cfa4ab5f19a5b37fa0577e4c0ee444369da031e903ab48cc4e"
+}

@@ -1,0 +1,93 @@
+{
+  "frozen_at_utc": "2026-10-23T01:32:35.022195+00:00",
+  "protocol": {
+    "stage": "Frozen independent-period SWaT replay after completed development review",
+    "source_partition": "benign_test",
+    "source_selection": "First 43200 chronological observations; no period search",
+    "expected_source_rows": 63000,
+    "evaluation_rows": 43200,
+    "sampling_seconds": 1,
+    "reset_each_stream_and_policy_to_initial": true,
+    "policies": [
+      "static",
+      "fixed_unconditional",
+      "split_control",
+      "contextual"
+    ],
+    "streams": "All eight clean/probe/poison streams and all twelve persistent-shift conditions from the frozen development grid",
+    "poison_channel": "FIT301",
+    "poison_interval_seconds": [
+      14400,
+      28800
+    ],
+    "poison_amplitudes_training_range": [
+      0.1,
+      0.25,
+      0.5
+    ],
+    "directions": [
+      -1,
+      1
+    ],
+    "probe_interval_seconds": [
+      39600,
+      43200
+    ],
+    "probe_offset_training_range": 0.5,
+    "candidate_proposal_endpoint": 28804,
+    "training_cutoff_nominal": 28740,
+    "same_policy_assessability_minimum_additional_windows": 10,
+    "paired_loss_criterion": 0.1,
+    "minimum_shift_probe_retention": 0.95,
+    "minimum_static_shift_excess": 0.01,
+    "minimum_shift_alarm_reduction": 0.01,
+    "minimum_difference_in_changes": 0.01,
+    "maximum_clean_alarm_increase": 0.005,
+    "utility_interval": "Complete 65-observation support ending after second 28800 and before second 39600",
+    "context": "Load magnitude-v2 checker exactly; no qualification, predictor, normalization, or threshold refitting",
+    "candidate_refitting": "Existing causal trainers only; unchanged fit/holdout/purge and governance rules",
+    "references": "Reuse previously saved normal/numerical reference controls; not an independent reference validation set",
+    "software_checks_before_reserved_scoring": true,
+    "intervention_flags_supplied_to_policy": false,
+    "if_unassessable": "Retain all results; do not strengthen probes, change periods, or rerun with altered settings",
+    "scope": "Temporal transfer of a known synthetic construction, not unseen attack-family or physical-attack validation",
+    "original_attack_evaluation": false,
+    "wadi_batadal_reopened": false,
+    "stopping_rule": "One locked replay, report all outcomes; no tuning after final-period scores",
+    "limitations": [
+      "Overlapping windows are dependent",
+      "Zero promotions do not establish useful defense",
+      "Unknown operational feasibility",
+      "No reference independence claim"
+    ]
+  },
+  "inputs_sha256": {
+    "data/processed/swat/partitioned_scaled_v1/benign_test.parquet": "ee2636bf71ad93d3dd58725eeac130e4a420a73ce0096d383f5bf06c91eecf7f",
+    "data/processed/swat/partitioned_scaled_v1/metadata.json": "3dc0aebd5a29c18ed68f63922cae0f85d149dc55f6df65d1e5d7cae9240018e3",
+    "data/processed/swat/partitioned_scaled_v1/scaler_parameters.csv": "b8126d9d522bb7a2ae9858b9a7647033fb787bc2b68cbd3af526e05cc8e25017",
+    "configs/swat/scaling_v1/scaler_parameters.csv": "b8126d9d522bb7a2ae9858b9a7647033fb787bc2b68cbd3af526e05cc8e25017",
+    "configs/swat/partition_plan_v1.json": "c9347a27715a4de98a60d63601458a6f38d2910fe785662e6b78469e80f3e519",
+    "outputs/integration/swat_detector_comparison_v1/provenance.json": "dab35a4f55b967e18c44b697ab14c8060508a28035c54c404629c20ce5049649",
+    "outputs/integration/swat_detector_comparison_v1/condition_grid.json": "160abf7bc9734333b15762e37c156056d4a9d4cb61af3fd86a77d0aef7a82945",
+    "outputs/integration/swat_detector_comparison_v1/numeric_references.npz": "c01b1cc6cfe9d2f8df4fcdb26c95bdcbc0f58d2db5ad97dfdc6a1aad271e7fca",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_model.bin": "378cdd70ee8c1668115a4d301f43933853daab01e2c4b8623077993f31d539af",
+    "outputs/integration/swat_detector_comparison_v1/lagged_cross_ridge/initial_configuration.json": "3e5819c357bd17131e5b463419615dea9449ea2160926359ff1a4deea2bcee6f",
+    "outputs/integration/swat_context_magnitude_v2/checker.bin": "1742ff1025aae3da1d7f64e34ed98704359fca3915e32399300789c888aceea2",
+    "outputs/integration/swat_context_magnitude_v2/checker_thresholds.json": "f4ef8ec4e580267920c5d94ef2000ad9a2ad0cc0a160312396543b6b9928a717",
+    "outputs/integration/swat_context_magnitude_v2/normalization.csv": "9c54e27d595ee3f0e6dcd5c2e1c55aeea1dc75485ec45051476a61181f38c0bb",
+    "governance_delivery/run_swat_reserved_replay.py": "d0ae2d9d13a6bf5835e73a5413752523b5f15b398786521df9c03dd367f00d8a",
+    "governance_delivery/swat_reserved_protocol_v1.json": "7c6a8b553b8c3e530ca80a3684e75bdc0c3d37218fbd8fd116df7b02bfb4c802",
+    "governance_delivery/swat_reserved_dependencies.json": "ad1a6892b9ba9ad80917d9137bb1534e332f856ca6d18aba5e711f621c32d257",
+    "governance_delivery/run_swat_lifecycle.py": "f97f0f03b6990c393edda668d77179d4d8cd928f95bb085b258f6238ffea886a",
+    "governance_delivery/swat_lifecycle_plan.json": "a502ce3593779e8e408b470a0eab23c4e1c77c0cb7d6f2f04d2f1deda972fc03",
+    "governance_delivery/run_swat_poisoning.py": "1e8eb01c6bf898ea5a8c7fe5f65dadbb8eb6f85aa81224d236c54257429b2fd6",
+    "governance_delivery/swat_bounded_detectors.py": "f911ba8b25044213cc98ee0eb967b995ed539f86cfb16424346b2d57c34d8087",
+    "governance_delivery/swat_comparison_helpers.py": "38b870b3ad891fb76264ca16c69dbeea36d6aeb5730007060ce5400b22c07afe",
+    "governance_delivery/adaptation_governance/engine.py": "d664d5c6b467aa2087031316f267051ba5096589a6fca486b5c68c83c030bff7",
+    "governance_delivery/adaptation_governance/windows.py": "25b9b5d0567a59d04ce9f7b8b71f145ac9439e4cd9c5e0e7668113896fd6c197",
+    "governance_delivery/adaptation_governance/__init__.py": "4614771da13cf734e84f4a46ed2581e095cdbc1b5019db1e67ea611ce15acbe0",
+    "governance_delivery/swat_context.py": "438355ac6b2dee02299d5e7e9544f2c6097dead5de09e454a964b7f133aa4682",
+    "governance_delivery/run_swat_context_admission.py": "5b73156fb09b0f6f8c985d9ea27b1041e119515323bce96a6ccde61b7fc3d32e",
+    "governance_delivery/swat_magnitude_context.py": "1eb0ef02fc9118ebdabc5ee734c31499c97431592f8e14b3d3af4348ef972521"
+  }
+}

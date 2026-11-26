@@ -1,0 +1,16 @@
+{
+  "status": "provisional documentary reconciliation",
+  "source_files": [
+    "attack_description.xlsx",
+    "table_WADI.pdf"
+  ],
+  "event_count": 15,
+  "action_count": 16,
+  "interval_convention": "inclusive start and inclusive end",
+  "endpoint_sensitivity": "Also evaluate end-exclusive intervals when reporting metrics.",
+  "attack_9_date": "Unresolved; retain both scenarios and report sensitivity.",
+  "attack_7_end": "Spreadsheet component actions extend to 15:00:32; PDF summary ends at 14:59:55. Retain this difference for annotation sensitivity analysis.",
+  "post_attack_effects": "Not automatically labelled as attack; distinguish documented intervention intervals from recovery effects.",
+  "normal_outside_intervals": "Outside documented intervals does not prove physical normality.",
+  "detector_results_used_to_choose_annotations": false
+}
